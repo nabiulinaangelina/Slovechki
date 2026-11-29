@@ -1,67 +1,72 @@
 [
   {
     "unit": 1,
-    "term": "Premise",
+    "term": "premise",
     "translation": "предпосылка; исходное положение, служащее основой вывода или аргумента"
   },
   {
     "unit": 1,
-    "term": "Switch",
+    "term": "switch",
     "translation": "сетевой коммутатор"
   },
   {
     "unit": 2,
-    "term": "To model off and on",
+    "term": "to model off and on",
     "translation": "брать за образец; моделировать на основе примера, внося вариации в исполнение"
   },
   {
     "unit": 4,
-    "term": "Data breach",
+    "term": "data breach",
     "translation": "утечка данных; инцидент несанкционированного доступа к конфиденциальной информации"
   },
   {
     "unit": 4,
-    "term": "Exfiltrate",
+    "term": "exfiltrate",
     "translation": "тайно извлекать или выводить данные из компьютерной системы"
   },
   {
     "unit": 5,
-    "term": "Asset",
+    "term": "asset",
     "translation": "актив; ценное имущество или ресурс организации"
   },
   {
     "unit": 5,
-    "term": "Competitive edge",
+    "term": "competitive edge",
     "translation": "конкурентное преимущество"
   },
   {
     "unit": 5,
-    "term": "Corruption",
+    "term": "corruption",
     "translation": "коррупция; нечестное или незаконное поведение"
   },
   {
     "unit": 5,
-    "term": "Data breach",
+    "term": "data breach",
     "translation": "утечка данных; инцидент несанкционированного доступа к конфиденциальной информации"
   },
   {
     "unit": 6,
-    "term": "Machine language",
+    "term": "machine language",
     "translation": "машинный язык (двоичный код, непосредственно понятный процессору)"
   },
   {
     "unit": 8,
-    "term": "Self-correction",
+    "term": "self-correction",
     "translation": "самоисправление; автоматическое исправление собственных ошибок"
   },
   {
     "unit": 11,
-    "term": "Concurrency",
+    "term": "concurrency",
     "translation": "параллельное выполнение нескольких задач; конкурентность"
   },
   {
     "unit": 11,
-    "term": "Underpinning",
+    "term": "underpinning",
     "translation": "основа; поддерживающая структура"
+  },
+  {
+    "unit": 7,
+    "term": "stalwart",
+    "translation": "оплот"
   }
 ]
