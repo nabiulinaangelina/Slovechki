@@ -72,7 +72,7 @@
     {
       "id": "u01-001",
       "unit": 1,
-      "term": "Analog signals",
+      "term": "analog signals",
       "partOfSpeech": "n",
       "translation": "аналоговые сигналы",
       "isPhrase": true
@@ -80,7 +80,7 @@
     {
       "id": "u01-002",
       "unit": 1,
-      "term": "Appliance",
+      "term": "appliance",
       "partOfSpeech": "n",
       "translation": "приспособление, прибор",
       "isPhrase": false
@@ -88,7 +88,7 @@
     {
       "id": "u01-003",
       "unit": 1,
-      "term": "Broadband",
+      "term": "broadband",
       "partOfSpeech": "n",
       "translation": "широкополосный",
       "isPhrase": false
@@ -96,23 +96,23 @@
     {
       "id": "u01-004",
       "unit": 1,
-      "term": "Bus topology",
+      "term": "bus topology",
       "partOfSpeech": "n",
-      "translation": "Шинная топология",
+      "translation": "шинная топология",
       "isPhrase": true
     },
     {
       "id": "u01-005",
       "unit": 1,
-      "term": "Client/server network",
+      "term": "client/server network",
       "partOfSpeech": "n",
-      "translation": "Сеть клиент-сервер",
+      "translation": "сеть клиент-сервер",
       "isPhrase": true
     },
     {
       "id": "u01-006",
       "unit": 1,
-      "term": "Collide",
+      "term": "collide",
       "partOfSpeech": "v",
       "translation": "сталкиваться, вступать в противоречие",
       "isPhrase": false
@@ -120,7 +120,7 @@
     {
       "id": "u01-007",
       "unit": 1,
-      "term": "Colon",
+      "term": "colon",
       "partOfSpeech": "n",
       "translation": "двоеточие",
       "isPhrase": false
@@ -128,7 +128,7 @@
     {
       "id": "u01-008",
       "unit": 1,
-      "term": "Communication channel",
+      "term": "communication channel",
       "partOfSpeech": "n",
       "translation": "канал связи",
       "isPhrase": true
@@ -136,7 +136,7 @@
     {
       "id": "u01-009",
       "unit": 1,
-      "term": "Congestion",
+      "term": "congestion",
       "partOfSpeech": "n",
       "translation": "перегруженность",
       "isPhrase": false
@@ -144,7 +144,7 @@
     {
       "id": "u01-010",
       "unit": 1,
-      "term": "Decimal (number) system",
+      "term": "decimal (number) system",
       "partOfSpeech": "n",
       "translation": "десятичная система счисления",
       "isPhrase": true
@@ -152,7 +152,7 @@
     {
       "id": "u01-011",
       "unit": 1,
-      "term": "Digital signals",
+      "term": "digital signals",
       "partOfSpeech": "n",
       "translation": "цифровые сигналы",
       "isPhrase": true
@@ -160,7 +160,7 @@
     {
       "id": "u01-012",
       "unit": 1,
-      "term": "Diffuse",
+      "term": "diffuse",
       "partOfSpeech": "v",
       "translation": "рассеивать, распространять",
       "isPhrase": false
@@ -168,7 +168,7 @@
     {
       "id": "u01-013",
       "unit": 1,
-      "term": "Distorted",
+      "term": "distorted",
       "partOfSpeech": "adj",
       "translation": "искаженный",
       "isPhrase": false
@@ -176,7 +176,7 @@
     {
       "id": "u01-014",
       "unit": 1,
-      "term": "Emerging",
+      "term": "emerging",
       "partOfSpeech": "adj",
       "translation": "развивающийся, начинающий существование",
       "isPhrase": false
@@ -184,7 +184,7 @@
     {
       "id": "u01-015",
       "unit": 1,
-      "term": "Fiber optics",
+      "term": "fiber optics",
       "partOfSpeech": "n",
       "translation": "оптическое волокно",
       "isPhrase": true
@@ -192,7 +192,7 @@
     {
       "id": "u01-016",
       "unit": 1,
-      "term": "Gateway",
+      "term": "gateway",
       "partOfSpeech": "n",
       "translation": "шлюз",
       "isPhrase": false
@@ -200,7 +200,7 @@
     {
       "id": "u01-017",
       "unit": 1,
-      "term": "Govern",
+      "term": "govern",
       "partOfSpeech": "v",
       "translation": "управлять",
       "isPhrase": false
@@ -208,7 +208,7 @@
     {
       "id": "u01-018",
       "unit": 1,
-      "term": "Hotspot",
+      "term": "hotspot",
       "partOfSpeech": "n",
       "translation": "беспроводная точка доступа",
       "isPhrase": false
@@ -216,7 +216,7 @@
     {
       "id": "u01-019",
       "unit": 1,
-      "term": "Hub",
+      "term": "hub",
       "partOfSpeech": "n",
       "translation": "концентратор",
       "isPhrase": false
@@ -224,7 +224,7 @@
     {
       "id": "u01-020",
       "unit": 1,
-      "term": "Ideation",
+      "term": "ideation",
       "partOfSpeech": "n",
       "translation": "способность к формированию и восприятию идей",
       "isPhrase": false
@@ -232,7 +232,7 @@
     {
       "id": "u01-021",
       "unit": 1,
-      "term": "Instant",
+      "term": "instant",
       "partOfSpeech": "adj",
       "translation": "мгновенный",
       "isPhrase": false
@@ -248,7 +248,7 @@
     {
       "id": "u01-023",
       "unit": 1,
-      "term": "Local area network (LAN)",
+      "term": "local area network (LAN)",
       "partOfSpeech": "n",
       "translation": "локальная сеть",
       "isPhrase": true
@@ -256,7 +256,7 @@
     {
       "id": "u01-024",
       "unit": 1,
-      "term": "Malware",
+      "term": "malware",
       "partOfSpeech": "n",
       "translation": "вредоносное ПО",
       "isPhrase": false
@@ -264,7 +264,7 @@
     {
       "id": "u01-025",
       "unit": 1,
-      "term": "Mesh topology",
+      "term": "mesh topology",
       "partOfSpeech": "n",
       "translation": "топология сетки, ячеистая топология, многосвязная сеть",
       "isPhrase": true
@@ -272,15 +272,15 @@
     {
       "id": "u01-026",
       "unit": 1,
-      "term": "Metropolitan area network (MAN)",
+      "term": "metropolitan area network (MAN)",
       "partOfSpeech": "n",
-      "translation": "Городская сеть",
+      "translation": "городская сеть",
       "isPhrase": true
     },
     {
       "id": "u01-027",
       "unit": 1,
-      "term": "Modem",
+      "term": "modem",
       "partOfSpeech": "n",
       "translation": "модем, модулятор-демодулятор",
       "isPhrase": false
@@ -288,7 +288,7 @@
     {
       "id": "u01-028",
       "unit": 1,
-      "term": "Network configuration",
+      "term": "network configuration",
       "partOfSpeech": "n",
       "translation": "сетевая конфигурация",
       "isPhrase": true
@@ -296,7 +296,7 @@
     {
       "id": "u01-029",
       "unit": 1,
-      "term": "Network outage",
+      "term": "network outage",
       "partOfSpeech": "n",
       "translation": "отказ сети",
       "isPhrase": true
@@ -304,7 +304,7 @@
     {
       "id": "u01-030",
       "unit": 1,
-      "term": "Network topology",
+      "term": "network topology",
       "partOfSpeech": "n",
       "translation": "сетевая топология",
       "isPhrase": true
@@ -312,7 +312,7 @@
     {
       "id": "u01-031",
       "unit": 1,
-      "term": "Nodes",
+      "term": "nodes",
       "partOfSpeech": "n",
       "translation": "аппаратные узлы (компоненты сети)",
       "isPhrase": false
@@ -320,7 +320,7 @@
     {
       "id": "u01-032",
       "unit": 1,
-      "term": "Peer-to-peer network",
+      "term": "peer-to-peer network",
       "partOfSpeech": "n",
       "translation": "одноранговая сеть",
       "isPhrase": true
@@ -328,7 +328,7 @@
     {
       "id": "u01-033",
       "unit": 1,
-      "term": "Personal area network (PAN)",
+      "term": "personal area network (PAN)",
       "partOfSpeech": "n",
       "translation": "персональная сеть",
       "isPhrase": true
@@ -336,7 +336,7 @@
     {
       "id": "u01-034",
       "unit": 1,
-      "term": "Premise",
+      "term": "premise",
       "partOfSpeech": "n",
       "translation": "предпосылка; исходное положение, служащее основой вывода или аргумента",
       "isPhrase": false
@@ -344,7 +344,7 @@
     {
       "id": "u01-035",
       "unit": 1,
-      "term": "Receiver",
+      "term": "receiver",
       "partOfSpeech": "n",
       "translation": "приемник",
       "isPhrase": false
@@ -352,7 +352,7 @@
     {
       "id": "u01-036",
       "unit": 1,
-      "term": "Repeater",
+      "term": "repeater",
       "partOfSpeech": "n",
       "translation": "ретранслятор",
       "isPhrase": false
@@ -360,15 +360,15 @@
     {
       "id": "u01-037",
       "unit": 1,
-      "term": "Ring topology",
+      "term": "ring topology",
       "partOfSpeech": "n",
-      "translation": "Кольцевая топология",
+      "translation": "кольцевая топология",
       "isPhrase": true
     },
     {
       "id": "u01-038",
       "unit": 1,
-      "term": "Router",
+      "term": "router",
       "partOfSpeech": "n",
       "translation": "роутер",
       "isPhrase": false
@@ -376,7 +376,7 @@
     {
       "id": "u01-039",
       "unit": 1,
-      "term": "Sample",
+      "term": "sample",
       "partOfSpeech": "n",
       "translation": "образец, шаблон",
       "isPhrase": false
@@ -384,7 +384,7 @@
     {
       "id": "u01-040",
       "unit": 1,
-      "term": "Signal interference",
+      "term": "signal interference",
       "partOfSpeech": "n",
       "translation": "помехи сигнала",
       "isPhrase": true
@@ -392,7 +392,7 @@
     {
       "id": "u01-041",
       "unit": 1,
-      "term": "Star topology",
+      "term": "star topology",
       "partOfSpeech": "n",
       "translation": "топология звезда",
       "isPhrase": true
@@ -400,7 +400,7 @@
     {
       "id": "u01-042",
       "unit": 1,
-      "term": "Switch",
+      "term": "switch",
       "partOfSpeech": "n",
       "translation": "сетевой коммутатор",
       "isPhrase": false
@@ -408,7 +408,7 @@
     {
       "id": "u01-043",
       "unit": 1,
-      "term": "Telecommunication",
+      "term": "telecommunication",
       "partOfSpeech": "n",
       "translation": "телекоммуникация",
       "isPhrase": false
@@ -416,7 +416,7 @@
     {
       "id": "u01-044",
       "unit": 1,
-      "term": "Transmission",
+      "term": "transmission",
       "partOfSpeech": "n",
       "translation": "передача",
       "isPhrase": false
@@ -424,7 +424,7 @@
     {
       "id": "u01-045",
       "unit": 1,
-      "term": "Transmitter",
+      "term": "transmitter",
       "partOfSpeech": "n",
       "translation": "передатчик",
       "isPhrase": false
@@ -432,7 +432,7 @@
     {
       "id": "u01-046",
       "unit": 1,
-      "term": "Tree topology",
+      "term": "tree topology",
       "partOfSpeech": "n",
       "translation": "древовидная топология",
       "isPhrase": true
@@ -440,7 +440,7 @@
     {
       "id": "u01-047",
       "unit": 1,
-      "term": "Vulnerable",
+      "term": "vulnerable",
       "partOfSpeech": "adj",
       "translation": "уязвимый",
       "isPhrase": false
@@ -448,7 +448,7 @@
     {
       "id": "u01-048",
       "unit": 1,
-      "term": "Wide area network (WAN)",
+      "term": "wide area network (WAN)",
       "partOfSpeech": "n",
       "translation": "глобальная сеть, широкомасштабная сеть",
       "isPhrase": true
@@ -456,15 +456,15 @@
     {
       "id": "u01-049",
       "unit": 1,
-      "term": "Wireless fidelity (Wi-Fi)",
+      "term": "wireless fidelity (Wi-Fi)",
       "partOfSpeech": "n",
-      "translation": "Вай-фай, беспроводной доступ в интернет",
+      "translation": "вай-фай, беспроводной доступ в интернет",
       "isPhrase": true
     },
     {
       "id": "u01-050",
       "unit": 1,
-      "term": "Wireless local area network (WLAN)",
+      "term": "wireless local area network (WLAN)",
       "partOfSpeech": "n",
       "translation": "беспроводная локальная сеть",
       "isPhrase": true
@@ -472,7 +472,7 @@
     {
       "id": "u02-001",
       "unit": 2,
-      "term": "Address bar",
+      "term": "address bar",
       "partOfSpeech": "n",
       "translation": "адресная строка,",
       "isPhrase": true
@@ -480,7 +480,7 @@
     {
       "id": "u02-002",
       "unit": 2,
-      "term": "Application layer",
+      "term": "application layer",
       "partOfSpeech": "n",
       "translation": "протокол прикладного уровня, прикладной уровень",
       "isPhrase": true
@@ -488,7 +488,7 @@
     {
       "id": "u02-003",
       "unit": 2,
-      "term": "Application Programming Interface (API)",
+      "term": "application programming interface (API)",
       "partOfSpeech": "n",
       "translation": "программный интерфейс приложения",
       "isPhrase": true
@@ -496,7 +496,7 @@
     {
       "id": "u02-004",
       "unit": 2,
-      "term": "Coin",
+      "term": "coin",
       "partOfSpeech": "v",
       "translation": "придумывать, создавать",
       "isPhrase": false
@@ -504,7 +504,7 @@
     {
       "id": "u02-005",
       "unit": 2,
-      "term": "Delete",
+      "term": "delete",
       "partOfSpeech": "v",
       "translation": "удалять/удалить",
       "isPhrase": false
@@ -512,7 +512,7 @@
     {
       "id": "u02-006",
       "unit": 2,
-      "term": "Domain Name System (DNS)",
+      "term": "domain name system (DNS)",
       "partOfSpeech": "n",
       "translation": "система доменных имен",
       "isPhrase": true
@@ -520,7 +520,7 @@
     {
       "id": "u02-007",
       "unit": 2,
-      "term": "Download",
+      "term": "download",
       "partOfSpeech": "v",
       "translation": "загружать",
       "isPhrase": false
@@ -528,7 +528,7 @@
     {
       "id": "u02-008",
       "unit": 2,
-      "term": "Eliminate",
+      "term": "eliminate",
       "partOfSpeech": "v",
       "translation": "устранять, исключать",
       "isPhrase": false
@@ -536,7 +536,7 @@
     {
       "id": "u02-009",
       "unit": 2,
-      "term": "Envision",
+      "term": "envision",
       "partOfSpeech": "v",
       "translation": "представлять себе/ собой; воображать",
       "isPhrase": false
@@ -544,7 +544,7 @@
     {
       "id": "u02-010",
       "unit": 2,
-      "term": "Fetch",
+      "term": "fetch",
       "partOfSpeech": "v",
       "translation": "(комп.) считывать в оперативную память, выводить, доставлять",
       "isPhrase": false
@@ -552,7 +552,7 @@
     {
       "id": "u02-011",
       "unit": 2,
-      "term": "Hypertext",
+      "term": "hypertext",
       "partOfSpeech": "n",
       "translation": "гипертекст, обобщенный текст (многоуровневый способ представления информации при помощи связей между документами)",
       "isPhrase": false
@@ -560,31 +560,31 @@
     {
       "id": "u02-012",
       "unit": 2,
-      "term": "Hypertext Markup Language (HTML)",
+      "term": "hypertext markup language (HTML)",
       "partOfSpeech": "n",
-      "translation": "(Hypertext Markup Language) язык гипертекстовой разметки",
+      "translation": "(hypertext markup language) язык гипертекстовой разметки",
       "isPhrase": true
     },
     {
       "id": "u02-013",
       "unit": 2,
-      "term": "Hypertext Transfer Protocol (HTTP)",
+      "term": "hypertext transfer protocol (HTTP)",
       "partOfSpeech": "n",
-      "translation": "Hyper Text Transfer Protocol-протокол гипертекстовой передачи",
+      "translation": "hyper text transfer protocol-протокол гипертекстовой передачи",
       "isPhrase": true
     },
     {
       "id": "u02-014",
       "unit": 2,
-      "term": "Hypertext Transfer Protocol Secure (HTTPS)",
+      "term": "hypertext transfer protocol secure (HTTPS)",
       "partOfSpeech": "n",
-      "translation": "Защищённый протокол передачи гипертекста",
+      "translation": "защищённый протокол передачи гипертекста",
       "isPhrase": true
     },
     {
       "id": "u02-015",
       "unit": 2,
-      "term": "Implement",
+      "term": "implement",
       "partOfSpeech": "v",
       "translation": "выполнять, осуществлять",
       "isPhrase": false
@@ -592,7 +592,7 @@
     {
       "id": "u02-016",
       "unit": 2,
-      "term": "Inbound email",
+      "term": "inbound email",
       "partOfSpeech": "n",
       "translation": "входящая электронная почта",
       "isPhrase": true
@@ -600,7 +600,7 @@
     {
       "id": "u02-017",
       "unit": 2,
-      "term": "Interlinking",
+      "term": "interlinking",
       "partOfSpeech": "n",
       "translation": "перелинковка, взаимная связь, соединение",
       "isPhrase": false
@@ -608,15 +608,15 @@
     {
       "id": "u02-018",
       "unit": 2,
-      "term": "Internet Message Access Protocol (IMAP)",
+      "term": "internet message access protocol (IMAP)",
       "partOfSpeech": "n",
-      "translation": "протокол доступа к электронной почте Интернета",
+      "translation": "протокол доступа к электронной почте интернета",
       "isPhrase": true
     },
     {
       "id": "u02-019",
       "unit": 2,
-      "term": "Link",
+      "term": "link",
       "partOfSpeech": "n",
       "translation": "ссылка",
       "isPhrase": false
@@ -624,7 +624,7 @@
     {
       "id": "u02-020",
       "unit": 2,
-      "term": "Mail server",
+      "term": "mail server",
       "partOfSpeech": "n",
       "translation": "сервер электронной почты, удалённая почта",
       "isPhrase": true
@@ -632,7 +632,7 @@
     {
       "id": "u02-021",
       "unit": 2,
-      "term": "Major shift",
+      "term": "major shift",
       "partOfSpeech": "n",
       "translation": "значительное(ый) изменение/сдвиг, поворот в жизни",
       "isPhrase": true
@@ -640,7 +640,7 @@
     {
       "id": "u02-022",
       "unit": 2,
-      "term": "Middleware",
+      "term": "middleware",
       "partOfSpeech": "n",
       "translation": "промежуточное программное обеспечение",
       "isPhrase": false
@@ -648,7 +648,7 @@
     {
       "id": "u02-023",
       "unit": 2,
-      "term": "Near-ubiquity",
+      "term": "near-ubiquity",
       "partOfSpeech": "n",
       "translation": "почти повсеместное распространение",
       "isPhrase": false
@@ -656,7 +656,7 @@
     {
       "id": "u02-024",
       "unit": 2,
-      "term": "Outbound email",
+      "term": "outbound email",
       "partOfSpeech": "n",
       "translation": "исходящая электронная почта",
       "isPhrase": true
@@ -664,7 +664,7 @@
     {
       "id": "u02-025",
       "unit": 2,
-      "term": "Oversee",
+      "term": "oversee",
       "partOfSpeech": "v",
       "translation": "наблюдать, отслеживать",
       "isPhrase": false
@@ -672,7 +672,7 @@
     {
       "id": "u02-026",
       "unit": 2,
-      "term": "Pertain",
+      "term": "pertain",
       "partOfSpeech": "v",
       "translation": "относиться, принадлежать",
       "isPhrase": false
@@ -680,7 +680,7 @@
     {
       "id": "u02-027",
       "unit": 2,
-      "term": "Post Office Protocol (POP)",
+      "term": "post office protocol (POP)",
       "partOfSpeech": "n",
       "translation": "почтовый протокол, протокол отделения связи",
       "isPhrase": true
@@ -688,7 +688,7 @@
     {
       "id": "u02-028",
       "unit": 2,
-      "term": "Proponent",
+      "term": "proponent",
       "partOfSpeech": "n",
       "translation": "сторонник",
       "isPhrase": false
@@ -696,7 +696,7 @@
     {
       "id": "u02-029",
       "unit": 2,
-      "term": "Retrieve",
+      "term": "retrieve",
       "partOfSpeech": "v",
       "translation": "извлекать, отыскать, вернуть себе",
       "isPhrase": false
@@ -704,7 +704,7 @@
     {
       "id": "u02-030",
       "unit": 2,
-      "term": "Revolve (around)",
+      "term": "revolve (around)",
       "partOfSpeech": "v",
       "translation": "крутиться (вокруг), быть так или иначе связанным с, иметь отношение к",
       "isPhrase": true
@@ -712,7 +712,7 @@
     {
       "id": "u02-031",
       "unit": 2,
-      "term": "Simple Mail Transfer Protocol (SMTP)",
+      "term": "simple mail transfer protocol (SMTP)",
       "partOfSpeech": "n",
       "translation": "простой протокол электронной почты",
       "isPhrase": true
@@ -720,7 +720,7 @@
     {
       "id": "u02-032",
       "unit": 2,
-      "term": "Static web page",
+      "term": "static web page",
       "partOfSpeech": "n",
       "translation": "статическая веб-страница",
       "isPhrase": true
@@ -728,7 +728,7 @@
     {
       "id": "u02-033",
       "unit": 2,
-      "term": "Still-to-be-realised",
+      "term": "still-to-be-realised",
       "partOfSpeech": "adj",
       "translation": "еще предстоящий к реализации",
       "isPhrase": false
@@ -736,7 +736,7 @@
     {
       "id": "u02-034",
       "unit": 2,
-      "term": "To model off and on",
+      "term": "to model off and on",
       "partOfSpeech": "v",
       "translation": "брать за образец; моделировать на основе примера, внося вариации в исполнение",
       "isPhrase": true
@@ -744,7 +744,7 @@
     {
       "id": "u02-035",
       "unit": 2,
-      "term": "Tokenization",
+      "term": "tokenization",
       "partOfSpeech": "n",
       "translation": "токенизация",
       "isPhrase": false
@@ -752,7 +752,7 @@
     {
       "id": "u02-036",
       "unit": 2,
-      "term": "Uniform Resource Identifier (URI)",
+      "term": "uniform resource identifier (URI)",
       "partOfSpeech": "n",
       "translation": "унифицированный идентификатор ресурса",
       "isPhrase": true
@@ -760,9 +760,9 @@
     {
       "id": "u02-037",
       "unit": 2,
-      "term": "Uniform Resource Locator (URL)",
+      "term": "uniform resource locator (URL)",
       "partOfSpeech": "n",
-      "translation": "Uniform Resource Locator- универсальный указатель ресурса",
+      "translation": "uniform resource locator- универсальный указатель ресурса",
       "isPhrase": true
     },
     {
@@ -770,13 +770,13 @@
       "unit": 2,
       "term": "W3C",
       "partOfSpeech": "n",
-      "translation": "Консорциум мировой сети, Консорциум W3C по созданию новых стандартов",
+      "translation": "консорциум мировой сети, консорциум W3C по созданию новых стандартов",
       "isPhrase": false
     },
     {
       "id": "u02-039",
       "unit": 2,
-      "term": "Webpage",
+      "term": "webpage",
       "partOfSpeech": "n",
       "translation": "веб-страница, интернет-страница",
       "isPhrase": false
@@ -792,7 +792,7 @@
     {
       "id": "u03-001",
       "unit": 3,
-      "term": "Agile (infrastructure)",
+      "term": "agile (infrastructure)",
       "partOfSpeech": "adj",
       "translation": "гибкий",
       "isPhrase": true
@@ -800,7 +800,7 @@
     {
       "id": "u03-002",
       "unit": 3,
-      "term": "Cloud deployment model",
+      "term": "cloud deployment model",
       "partOfSpeech": "n",
       "translation": "модель использования облака",
       "isPhrase": true
@@ -808,7 +808,7 @@
     {
       "id": "u03-003",
       "unit": 3,
-      "term": "Coherent (structure)",
+      "term": "coherent (structure)",
       "partOfSpeech": "adj",
       "translation": "последовательный, согласованный, связный",
       "isPhrase": true
@@ -816,7 +816,7 @@
     {
       "id": "u03-004",
       "unit": 3,
-      "term": "CSS (Cascading Style Sheets)",
+      "term": "CSS (cascading style sheets)",
       "partOfSpeech": "n",
       "translation": "каскадные таблицы стилей",
       "isPhrase": true
@@ -824,7 +824,7 @@
     {
       "id": "u03-005",
       "unit": 3,
-      "term": "Domain name",
+      "term": "domain name",
       "partOfSpeech": "n",
       "translation": "доменное имя",
       "isPhrase": true
@@ -832,7 +832,7 @@
     {
       "id": "u03-006",
       "unit": 3,
-      "term": "Domain Name System (DNS)",
+      "term": "domain name system (DNS)",
       "partOfSpeech": "n",
       "translation": "система доменных имен",
       "isPhrase": true
@@ -840,7 +840,7 @@
     {
       "id": "u03-007",
       "unit": 3,
-      "term": "Elasticity",
+      "term": "elasticity",
       "partOfSpeech": "n",
       "translation": "эластичность",
       "isPhrase": false
@@ -848,7 +848,7 @@
     {
       "id": "u03-008",
       "unit": 3,
-      "term": "Footer",
+      "term": "footer",
       "partOfSpeech": "n",
       "translation": "нижний колонтитул",
       "isPhrase": false
@@ -856,7 +856,7 @@
     {
       "id": "u03-009",
       "unit": 3,
-      "term": "Header",
+      "term": "header",
       "partOfSpeech": "n",
       "translation": "верхний колонтитул",
       "isPhrase": false
@@ -864,7 +864,7 @@
     {
       "id": "u03-010",
       "unit": 3,
-      "term": "IaaS (Infrastructure as a Service)",
+      "term": "IaaS (infrastructure as a service)",
       "partOfSpeech": "n",
       "translation": "инфраструктура как услуга",
       "isPhrase": true
@@ -872,7 +872,7 @@
     {
       "id": "u03-011",
       "unit": 3,
-      "term": "Lease",
+      "term": "lease",
       "partOfSpeech": "v",
       "translation": "сдавать в аренду",
       "isPhrase": false
@@ -880,7 +880,7 @@
     {
       "id": "u03-012",
       "unit": 3,
-      "term": "Metering",
+      "term": "metering",
       "partOfSpeech": "n",
       "translation": "измерение",
       "isPhrase": false
@@ -888,7 +888,7 @@
     {
       "id": "u03-013",
       "unit": 3,
-      "term": "Multi-tenant models",
+      "term": "multi-tenant models",
       "partOfSpeech": "adj",
       "translation": "многопользовательский",
       "isPhrase": true
@@ -896,7 +896,7 @@
     {
       "id": "u03-014",
       "unit": 3,
-      "term": "On-demand self-service",
+      "term": "on-demand self-service",
       "partOfSpeech": "n",
       "translation": "система самообслуживания по запросу",
       "isPhrase": true
@@ -904,7 +904,7 @@
     {
       "id": "u03-015",
       "unit": 3,
-      "term": "Orphan pages",
+      "term": "orphan pages",
       "partOfSpeech": "n",
       "translation": "страницы-сироты",
       "isPhrase": true
@@ -912,7 +912,7 @@
     {
       "id": "u03-016",
       "unit": 3,
-      "term": "PaaS (Platform as a Service)",
+      "term": "PaaS (platform as a service)",
       "partOfSpeech": "n",
       "translation": "платформа как услуга",
       "isPhrase": true
@@ -920,7 +920,7 @@
     {
       "id": "u03-017",
       "unit": 3,
-      "term": "Packet-switched computer systems",
+      "term": "packet-switched computer systems",
       "partOfSpeech": "adj",
       "translation": "с коммутацией пакетов",
       "isPhrase": true
@@ -928,7 +928,7 @@
     {
       "id": "u03-018",
       "unit": 3,
-      "term": "Premises",
+      "term": "premises",
       "partOfSpeech": "n",
       "translation": "помещение",
       "isPhrase": false
@@ -936,7 +936,7 @@
     {
       "id": "u03-019",
       "unit": 3,
-      "term": "Provision",
+      "term": "provision",
       "partOfSpeech": "v",
       "translation": "обеспечивать",
       "isPhrase": false
@@ -944,7 +944,7 @@
     {
       "id": "u03-020",
       "unit": 3,
-      "term": "Resource pooling",
+      "term": "resource pooling",
       "partOfSpeech": "n",
       "translation": "объединение ресурсов",
       "isPhrase": true
@@ -952,7 +952,7 @@
     {
       "id": "u03-021",
       "unit": 3,
-      "term": "Scalability",
+      "term": "scalability",
       "partOfSpeech": "n",
       "translation": "масштабируемость",
       "isPhrase": false
@@ -960,7 +960,7 @@
     {
       "id": "u03-022",
       "unit": 3,
-      "term": "Shrink",
+      "term": "shrink",
       "partOfSpeech": "v",
       "translation": "уменьшать, сокращать; уменьшаться",
       "isPhrase": false
@@ -968,7 +968,7 @@
     {
       "id": "u03-023",
       "unit": 3,
-      "term": "Software as a Service (SaaS)",
+      "term": "software as a service (SaaS)",
       "partOfSpeech": "n",
       "translation": "программное обеспечение как услуга",
       "isPhrase": true
@@ -976,7 +976,7 @@
     {
       "id": "u04-001",
       "unit": 4,
-      "term": "Alter",
+      "term": "alter",
       "partOfSpeech": "v",
       "translation": "изменять, переделывать",
       "isPhrase": false
@@ -984,7 +984,7 @@
     {
       "id": "u04-002",
       "unit": 4,
-      "term": "Backdoor virus",
+      "term": "backdoor virus",
       "partOfSpeech": "n",
       "translation": "вирус бэкдора",
       "isPhrase": true
@@ -992,7 +992,7 @@
     {
       "id": "u04-003",
       "unit": 4,
-      "term": "Compromise",
+      "term": "compromise",
       "partOfSpeech": "v",
       "translation": "(здесь) взломать,",
       "isPhrase": false
@@ -1000,7 +1000,7 @@
     {
       "id": "u04-004",
       "unit": 4,
-      "term": "Corrupt",
+      "term": "corrupt",
       "partOfSpeech": "v",
       "translation": "портиться/испорченный или коррумпированный",
       "isPhrase": false
@@ -1008,7 +1008,7 @@
     {
       "id": "u04-005",
       "unit": 4,
-      "term": "Data breach",
+      "term": "data breach",
       "partOfSpeech": "n",
       "translation": "утечка данных; инцидент несанкционированного доступа к конфиденциальной информации",
       "isPhrase": true
@@ -1016,7 +1016,7 @@
     {
       "id": "u04-006",
       "unit": 4,
-      "term": "Deem",
+      "term": "deem",
       "partOfSpeech": "v",
       "translation": "считать, полагать",
       "isPhrase": false
@@ -1024,7 +1024,7 @@
     {
       "id": "u04-007",
       "unit": 4,
-      "term": "Denial of service attack",
+      "term": "denial of service attack",
       "partOfSpeech": "n",
       "translation": "атака (системы) с целью нарушения нормального обслуживания пользователей",
       "isPhrase": true
@@ -1032,7 +1032,7 @@
     {
       "id": "u04-008",
       "unit": 4,
-      "term": "Disguise",
+      "term": "disguise",
       "partOfSpeech": "v",
       "translation": "маскировать, скрывать",
       "isPhrase": false
@@ -1040,7 +1040,7 @@
     {
       "id": "u04-009",
       "unit": 4,
-      "term": "Evade",
+      "term": "evade",
       "partOfSpeech": "v",
       "translation": "избегать, уклоняться",
       "isPhrase": false
@@ -1048,7 +1048,7 @@
     {
       "id": "u04-010",
       "unit": 4,
-      "term": "Exfiltrate",
+      "term": "exfiltrate",
       "partOfSpeech": "v",
       "translation": "тайно извлекать или выводить данные из компьютерной системы",
       "isPhrase": false
@@ -1056,7 +1056,7 @@
     {
       "id": "u04-011",
       "unit": 4,
-      "term": "Fileless malware",
+      "term": "fileless malware",
       "partOfSpeech": "n",
       "translation": "вредоносное ПО без файлов",
       "isPhrase": true
@@ -1064,7 +1064,7 @@
     {
       "id": "u04-012",
       "unit": 4,
-      "term": "Gain",
+      "term": "gain",
       "partOfSpeech": "v",
       "translation": "получать, приобретать",
       "isPhrase": false
@@ -1072,7 +1072,7 @@
     {
       "id": "u04-013",
       "unit": 4,
-      "term": "Grayware",
+      "term": "grayware",
       "partOfSpeech": "n",
       "translation": "потенциально нежелательное ПО",
       "isPhrase": false
@@ -1080,7 +1080,7 @@
     {
       "id": "u04-014",
       "unit": 4,
-      "term": "Intrusive",
+      "term": "intrusive",
       "partOfSpeech": "adj",
       "translation": "навязчивый, назойливый",
       "isPhrase": false
@@ -1088,7 +1088,7 @@
     {
       "id": "u04-015",
       "unit": 4,
-      "term": "Keylogger",
+      "term": "keylogger",
       "partOfSpeech": "n",
       "translation": "клавиатурный шпион, клавиатурный перехватчик",
       "isPhrase": false
@@ -1096,7 +1096,7 @@
     {
       "id": "u04-016",
       "unit": 4,
-      "term": "Keystroke",
+      "term": "keystroke",
       "partOfSpeech": "n",
       "translation": "нажатие клавиши или кнопки",
       "isPhrase": false
@@ -1104,7 +1104,7 @@
     {
       "id": "u04-017",
       "unit": 4,
-      "term": "Malicious",
+      "term": "malicious",
       "partOfSpeech": "adj",
       "translation": "вредоносный, зловредный",
       "isPhrase": false
@@ -1112,7 +1112,7 @@
     {
       "id": "u04-018",
       "unit": 4,
-      "term": "Malvertising",
+      "term": "malvertising",
       "partOfSpeech": "n",
       "translation": "вирусная реклама в интернете",
       "isPhrase": false
@@ -1120,7 +1120,7 @@
     {
       "id": "u04-019",
       "unit": 4,
-      "term": "Malware",
+      "term": "malware",
       "partOfSpeech": "n",
       "translation": "вредоносное ПО",
       "isPhrase": false
@@ -1128,7 +1128,7 @@
     {
       "id": "u04-020",
       "unit": 4,
-      "term": "Menacing",
+      "term": "menacing",
       "partOfSpeech": "adj",
       "translation": "грозный, угрожающий",
       "isPhrase": false
@@ -1136,7 +1136,7 @@
     {
       "id": "u04-021",
       "unit": 4,
-      "term": "Obfuscation technique",
+      "term": "obfuscation technique",
       "partOfSpeech": "n",
       "translation": "метод запутывания",
       "isPhrase": true
@@ -1144,7 +1144,7 @@
     {
       "id": "u04-022",
       "unit": 4,
-      "term": "Peer-to-peer",
+      "term": "peer-to-peer",
       "partOfSpeech": "n",
       "translation": "одноранговый, равный",
       "isPhrase": false
@@ -1152,7 +1152,7 @@
     {
       "id": "u04-023",
       "unit": 4,
-      "term": "Phishing",
+      "term": "phishing",
       "partOfSpeech": "n",
       "translation": "интернет мошенничество,фишинг",
       "isPhrase": false
@@ -1160,7 +1160,7 @@
     {
       "id": "u04-024",
       "unit": 4,
-      "term": "Potentially unwanted program (PUP)",
+      "term": "potentially unwanted program (PUP)",
       "partOfSpeech": "n",
       "translation": "потенциально нежелательная программа",
       "isPhrase": true
@@ -1168,7 +1168,7 @@
     {
       "id": "u04-025",
       "unit": 4,
-      "term": "Ransomware",
+      "term": "ransomware",
       "partOfSpeech": "n",
       "translation": "программа-вымогатель",
       "isPhrase": false
@@ -1176,7 +1176,7 @@
     {
       "id": "u04-026",
       "unit": 4,
-      "term": "Replication",
+      "term": "replication",
       "partOfSpeech": "n",
       "translation": "копирование, дублирование",
       "isPhrase": false
@@ -1184,7 +1184,7 @@
     {
       "id": "u04-027",
       "unit": 4,
-      "term": "Rootkit",
+      "term": "rootkit",
       "partOfSpeech": "n",
       "translation": "вредоносное ПО, которое обеспечивает маскировку процессов и файлов, управление событиями в системе и сбор данных системы,руткит",
       "isPhrase": false
@@ -1192,7 +1192,7 @@
     {
       "id": "u04-028",
       "unit": 4,
-      "term": "Self-replicate",
+      "term": "self-replicate",
       "partOfSpeech": "v",
       "translation": "самовоспроизводиться",
       "isPhrase": false
@@ -1200,7 +1200,7 @@
     {
       "id": "u04-029",
       "unit": 4,
-      "term": "Spyware",
+      "term": "spyware",
       "partOfSpeech": "n",
       "translation": "программа-шпион, шпионское программное обеспечение",
       "isPhrase": false
@@ -1208,7 +1208,7 @@
     {
       "id": "u04-030",
       "unit": 4,
-      "term": "Toolbar",
+      "term": "toolbar",
       "partOfSpeech": "n",
       "translation": "панель инструментов (на экране компьютера)",
       "isPhrase": false
@@ -1216,7 +1216,7 @@
     {
       "id": "u04-031",
       "unit": 4,
-      "term": "Vulnerability",
+      "term": "vulnerability",
       "partOfSpeech": "n",
       "translation": "уязвимость",
       "isPhrase": false
@@ -1224,7 +1224,7 @@
     {
       "id": "u05-001",
       "unit": 5,
-      "term": "Accompany",
+      "term": "accompany",
       "partOfSpeech": "v",
       "translation": "сопровождать",
       "isPhrase": false
@@ -1232,7 +1232,7 @@
     {
       "id": "u05-002",
       "unit": 5,
-      "term": "Asset",
+      "term": "asset",
       "partOfSpeech": "n",
       "translation": "актив; ценное имущество или ресурс организации",
       "isPhrase": false
@@ -1240,7 +1240,7 @@
     {
       "id": "u05-003",
       "unit": 5,
-      "term": "Autorun files",
+      "term": "autorun files",
       "partOfSpeech": "n",
       "translation": "файлы автозапуска",
       "isPhrase": true
@@ -1248,7 +1248,7 @@
     {
       "id": "u05-004",
       "unit": 5,
-      "term": "Bait",
+      "term": "bait",
       "partOfSpeech": "n",
       "translation": "заманивать",
       "isPhrase": false
@@ -1256,7 +1256,7 @@
     {
       "id": "u05-005",
       "unit": 5,
-      "term": "Brute force attack",
+      "term": "brute force attack",
       "partOfSpeech": "n",
       "translation": "атака полным перебором",
       "isPhrase": true
@@ -1264,7 +1264,7 @@
     {
       "id": "u05-006",
       "unit": 5,
-      "term": "Bypass the lockout",
+      "term": "bypass the lockout",
       "partOfSpeech": "v",
       "translation": "обойти блокировку",
       "isPhrase": true
@@ -1272,7 +1272,7 @@
     {
       "id": "u05-007",
       "unit": 5,
-      "term": "Comply",
+      "term": "comply",
       "partOfSpeech": "v",
       "translation": "соблюдать, выполнять, подчиняться",
       "isPhrase": false
@@ -1280,7 +1280,7 @@
     {
       "id": "u05-008",
       "unit": 5,
-      "term": "Competitive edge",
+      "term": "competitive edge",
       "partOfSpeech": "n",
       "translation": "конкурентное преимущество",
       "isPhrase": true
@@ -1288,7 +1288,7 @@
     {
       "id": "u05-009",
       "unit": 5,
-      "term": "Corruption",
+      "term": "corruption",
       "partOfSpeech": "n",
       "translation": "коррупция; нечестное или незаконное поведение",
       "isPhrase": false
@@ -1296,7 +1296,7 @@
     {
       "id": "u05-010",
       "unit": 5,
-      "term": "Crack the credentials",
+      "term": "crack the credentials",
       "partOfSpeech": "v",
       "translation": "взломать учетные данные",
       "isPhrase": true
@@ -1304,7 +1304,7 @@
     {
       "id": "u05-011",
       "unit": 5,
-      "term": "Credential theft",
+      "term": "credential theft",
       "partOfSpeech": "n",
       "translation": "кража учетных данных",
       "isPhrase": true
@@ -1312,15 +1312,15 @@
     {
       "id": "u05-012",
       "unit": 5,
-      "term": "Data backup",
+      "term": "data backup",
       "partOfSpeech": "n",
-      "translation": "Резервное копирование данных",
+      "translation": "резервное копирование данных",
       "isPhrase": true
     },
     {
       "id": "u05-013",
       "unit": 5,
-      "term": "Data breach",
+      "term": "data breach",
       "partOfSpeech": "n",
       "translation": "утечка данных; инцидент несанкционированного доступа к конфиденциальной информации",
       "isPhrase": true
@@ -1328,7 +1328,7 @@
     {
       "id": "u05-014",
       "unit": 5,
-      "term": "Data encryption",
+      "term": "data encryption",
       "partOfSpeech": "n",
       "translation": "шифрование данных",
       "isPhrase": true
@@ -1336,7 +1336,7 @@
     {
       "id": "u05-015",
       "unit": 5,
-      "term": "Data erasure",
+      "term": "data erasure",
       "partOfSpeech": "n",
       "translation": "стирание, уничтожение данных",
       "isPhrase": true
@@ -1344,7 +1344,7 @@
     {
       "id": "u05-016",
       "unit": 5,
-      "term": "Data masking",
+      "term": "data masking",
       "partOfSpeech": "n",
       "translation": "маскирование данных",
       "isPhrase": true
@@ -1352,7 +1352,7 @@
     {
       "id": "u05-017",
       "unit": 5,
-      "term": "Data security",
+      "term": "data security",
       "partOfSpeech": "n",
       "translation": "защита данных, сохранность данных, безопасность хранения данных",
       "isPhrase": true
@@ -1360,7 +1360,7 @@
     {
       "id": "u05-018",
       "unit": 5,
-      "term": "Decryption",
+      "term": "decryption",
       "partOfSpeech": "n",
       "translation": "расшифровка",
       "isPhrase": false
@@ -1368,7 +1368,7 @@
     {
       "id": "u05-019",
       "unit": 5,
-      "term": "Decryption key",
+      "term": "decryption key",
       "partOfSpeech": "n",
       "translation": "ключ дешифрования",
       "isPhrase": true
@@ -1376,7 +1376,7 @@
     {
       "id": "u05-020",
       "unit": 5,
-      "term": "Defraud",
+      "term": "defraud",
       "partOfSpeech": "v",
       "translation": "обманывать, мошенничать",
       "isPhrase": false
@@ -1384,7 +1384,7 @@
     {
       "id": "u05-021",
       "unit": 5,
-      "term": "Denial-of-service (DoS) attack",
+      "term": "denial-of-service (DoS) attack",
       "partOfSpeech": "n",
       "translation": "атака типа «отказ в обслуживании»",
       "isPhrase": true
@@ -1392,7 +1392,7 @@
     {
       "id": "u05-022",
       "unit": 5,
-      "term": "Derogatory",
+      "term": "derogatory",
       "partOfSpeech": "adj",
       "translation": "уничижительный, унизительный",
       "isPhrase": false
@@ -1400,7 +1400,7 @@
     {
       "id": "u05-023",
       "unit": 5,
-      "term": "Discarded",
+      "term": "discarded",
       "partOfSpeech": "adj",
       "translation": "выброшенный, выкинутый",
       "isPhrase": false
@@ -1408,7 +1408,7 @@
     {
       "id": "u05-024",
       "unit": 5,
-      "term": "Distributed denial-of-service (DDoS) attack",
+      "term": "distributed denial-of-service (DDoS) attack",
       "partOfSpeech": "n",
       "translation": "распределенная атака типа «отказ в обслуживании»",
       "isPhrase": true
@@ -1416,7 +1416,7 @@
     {
       "id": "u05-025",
       "unit": 5,
-      "term": "Drive-by attack",
+      "term": "drive-by attack",
       "partOfSpeech": "n",
       "translation": "атака с помощью скрытой загрузки",
       "isPhrase": true
@@ -1424,7 +1424,7 @@
     {
       "id": "u05-026",
       "unit": 5,
-      "term": "Gain access",
+      "term": "gain access",
       "partOfSpeech": "v",
       "translation": "получить доступ",
       "isPhrase": true
@@ -1432,7 +1432,7 @@
     {
       "id": "u05-027",
       "unit": 5,
-      "term": "Hassle",
+      "term": "hassle",
       "partOfSpeech": "n",
       "translation": "барьер, преграда, препятствие, трудность",
       "isPhrase": false
@@ -1440,7 +1440,7 @@
     {
       "id": "u05-028",
       "unit": 5,
-      "term": "High-profile",
+      "term": "high-profile",
       "partOfSpeech": "adj",
       "translation": "привлекающий внимание, заметный",
       "isPhrase": false
@@ -1448,7 +1448,7 @@
     {
       "id": "u05-029",
       "unit": 5,
-      "term": "Illegitimate requests",
+      "term": "illegitimate requests",
       "partOfSpeech": "n",
       "translation": "неправомерные запросы",
       "isPhrase": true
@@ -1456,7 +1456,7 @@
     {
       "id": "u05-030",
       "unit": 5,
-      "term": "Imposter",
+      "term": "imposter",
       "partOfSpeech": "n",
       "translation": "самозванец, обманщик",
       "isPhrase": false
@@ -1464,7 +1464,7 @@
     {
       "id": "u05-031",
       "unit": 5,
-      "term": "Inflammatory",
+      "term": "inflammatory",
       "partOfSpeech": "adj",
       "translation": "подстрекательский",
       "isPhrase": false
@@ -1472,7 +1472,7 @@
     {
       "id": "u05-032",
       "unit": 5,
-      "term": "Intercept",
+      "term": "intercept",
       "partOfSpeech": "v",
       "translation": "перехватить",
       "isPhrase": false
@@ -1480,7 +1480,7 @@
     {
       "id": "u05-033",
       "unit": 5,
-      "term": "Legitimate",
+      "term": "legitimate",
       "partOfSpeech": "adj",
       "translation": "законный, легальный",
       "isPhrase": false
@@ -1488,7 +1488,7 @@
     {
       "id": "u05-034",
       "unit": 5,
-      "term": "Lock-out policies",
+      "term": "lock-out policies",
       "partOfSpeech": "n",
       "translation": "политика блокировки",
       "isPhrase": true
@@ -1496,7 +1496,7 @@
     {
       "id": "u05-035",
       "unit": 5,
-      "term": "Login credentials",
+      "term": "login credentials",
       "partOfSpeech": "n",
       "translation": "учетные данные для входа",
       "isPhrase": true
@@ -1504,7 +1504,7 @@
     {
       "id": "u05-036",
       "unit": 5,
-      "term": "Liability",
+      "term": "liability",
       "partOfSpeech": "n",
       "translation": "ответственность, обязательство",
       "isPhrase": false
@@ -1512,7 +1512,7 @@
     {
       "id": "u05-037",
       "unit": 5,
-      "term": "Malicious",
+      "term": "malicious",
       "partOfSpeech": "adj",
       "translation": "злобный, злонамеренный",
       "isPhrase": false
@@ -1520,7 +1520,7 @@
     {
       "id": "u05-038",
       "unit": 5,
-      "term": "Malicious code",
+      "term": "malicious code",
       "partOfSpeech": "n",
       "translation": "вредоносный код",
       "isPhrase": true
@@ -1528,7 +1528,7 @@
     {
       "id": "u05-039",
       "unit": 5,
-      "term": "Malware-infected",
+      "term": "malware-infected",
       "partOfSpeech": "adj",
       "translation": "зараженный вредоносным ПО",
       "isPhrase": false
@@ -1536,7 +1536,7 @@
     {
       "id": "u05-040",
       "unit": 5,
-      "term": "Mitigate the risk",
+      "term": "mitigate the risk",
       "partOfSpeech": "v",
       "translation": "снижать риск",
       "isPhrase": true
@@ -1544,7 +1544,7 @@
     {
       "id": "u05-041",
       "unit": 5,
-      "term": "Obscure",
+      "term": "obscure",
       "partOfSpeech": "v",
       "translation": "запутывать, затруднять понимание, скрывать",
       "isPhrase": false
@@ -1552,7 +1552,7 @@
     {
       "id": "u05-042",
       "unit": 5,
-      "term": "Overwhelm",
+      "term": "overwhelm",
       "partOfSpeech": "v",
       "translation": "перегрузить",
       "isPhrase": false
@@ -1560,7 +1560,7 @@
     {
       "id": "u05-043",
       "unit": 5,
-      "term": "Pervasive",
+      "term": "pervasive",
       "partOfSpeech": "adj",
       "translation": "распространяющийся, проникающий, пропитывающий, заполняющий",
       "isPhrase": false
@@ -1568,7 +1568,7 @@
     {
       "id": "u05-044",
       "unit": 5,
-      "term": "Phishing attack",
+      "term": "phishing attack",
       "partOfSpeech": "n",
       "translation": "фишинговая атака",
       "isPhrase": true
@@ -1576,7 +1576,7 @@
     {
       "id": "u05-045",
       "unit": 5,
-      "term": "Ransomware",
+      "term": "ransomware",
       "partOfSpeech": "n",
       "translation": "программа-вымогатель",
       "isPhrase": false
@@ -1584,7 +1584,7 @@
     {
       "id": "u05-046",
       "unit": 5,
-      "term": "Ransomware attack",
+      "term": "ransomware attack",
       "partOfSpeech": "n",
       "translation": "атака в целях вымогательства выкупа",
       "isPhrase": true
@@ -1592,7 +1592,7 @@
     {
       "id": "u05-047",
       "unit": 5,
-      "term": "Recipient",
+      "term": "recipient",
       "partOfSpeech": "n",
       "translation": "получатель, адресат",
       "isPhrase": false
@@ -1600,7 +1600,7 @@
     {
       "id": "u05-048",
       "unit": 5,
-      "term": "Restore",
+      "term": "restore",
       "partOfSpeech": "v",
       "translation": "восстанавливать",
       "isPhrase": false
@@ -1608,7 +1608,7 @@
     {
       "id": "u05-049",
       "unit": 5,
-      "term": "Robust",
+      "term": "robust",
       "partOfSpeech": "adj",
       "translation": "крепкий, здоровый, сильный",
       "isPhrase": false
@@ -1616,7 +1616,7 @@
     {
       "id": "u05-050",
       "unit": 5,
-      "term": "Safeguard",
+      "term": "safeguard",
       "partOfSpeech": "v",
       "translation": "защищать",
       "isPhrase": false
@@ -1624,7 +1624,7 @@
     {
       "id": "u05-051",
       "unit": 5,
-      "term": "Scramble",
+      "term": "scramble",
       "partOfSpeech": "v",
       "translation": "путать, перемешивать",
       "isPhrase": false
@@ -1632,7 +1632,7 @@
     {
       "id": "u05-052",
       "unit": 5,
-      "term": "Social engineering",
+      "term": "social engineering",
       "partOfSpeech": "n",
       "translation": "социальная инженерия, получение личной информации из интернета незаконным образом (обманывая пользователей)",
       "isPhrase": true
@@ -1640,7 +1640,7 @@
     {
       "id": "u05-053",
       "unit": 5,
-      "term": "Spoofed",
+      "term": "spoofed",
       "partOfSpeech": "adj",
       "translation": "поддельный",
       "isPhrase": false
@@ -1648,7 +1648,7 @@
     {
       "id": "u05-054",
       "unit": 5,
-      "term": "Stellar",
+      "term": "stellar",
       "partOfSpeech": "adj",
       "translation": "выдающийся / звёздный",
       "isPhrase": false
@@ -1656,7 +1656,7 @@
     {
       "id": "u05-055",
       "unit": 5,
-      "term": "Stringent",
+      "term": "stringent",
       "partOfSpeech": "adj",
       "translation": "строгий, жесткий",
       "isPhrase": false
@@ -1664,7 +1664,7 @@
     {
       "id": "u05-056",
       "unit": 5,
-      "term": "Theft",
+      "term": "theft",
       "partOfSpeech": "n",
       "translation": "кража",
       "isPhrase": false
@@ -1672,7 +1672,7 @@
     {
       "id": "u05-057",
       "unit": 5,
-      "term": "Tokenization",
+      "term": "tokenization",
       "partOfSpeech": "n",
       "translation": "токенизация",
       "isPhrase": false
@@ -1680,7 +1680,7 @@
     {
       "id": "u05-058",
       "unit": 5,
-      "term": "Trustworthy",
+      "term": "trustworthy",
       "partOfSpeech": "adj",
       "translation": "надежный, заслуживающий доверия",
       "isPhrase": false
@@ -1688,7 +1688,7 @@
     {
       "id": "u05-059",
       "unit": 5,
-      "term": "Trickery",
+      "term": "trickery",
       "partOfSpeech": "n",
       "translation": "обман",
       "isPhrase": false
@@ -1696,7 +1696,7 @@
     {
       "id": "u05-060",
       "unit": 5,
-      "term": "Vigilant",
+      "term": "vigilant",
       "partOfSpeech": "adj",
       "translation": "внимательный, осмотрительный, бдительный",
       "isPhrase": false
@@ -1704,15 +1704,15 @@
     {
       "id": "u05-061",
       "unit": 5,
-      "term": "Virtual private network (VPN)",
+      "term": "virtual private network (VPN)",
       "partOfSpeech": "n",
-      "translation": "Виртуальная частная сеть, ВПН",
+      "translation": "виртуальная частная сеть, ВПН",
       "isPhrase": true
     },
     {
       "id": "u05-062",
       "unit": 5,
-      "term": "Web-filtering software",
+      "term": "web-filtering software",
       "partOfSpeech": "n",
       "translation": "программное обеспечение для веб-фильтрации",
       "isPhrase": true
@@ -1720,7 +1720,7 @@
     {
       "id": "u06-001",
       "unit": 6,
-      "term": "Adhere to",
+      "term": "adhere to",
       "partOfSpeech": "v",
       "translation": "придерживаться (правил, стандартов)",
       "isPhrase": true
@@ -1728,7 +1728,7 @@
     {
       "id": "u06-002",
       "unit": 6,
-      "term": "Algorithm",
+      "term": "algorithm",
       "partOfSpeech": "n",
       "translation": "алгоритм",
       "isPhrase": false
@@ -1736,7 +1736,7 @@
     {
       "id": "u06-003",
       "unit": 6,
-      "term": "Assembly language",
+      "term": "assembly language",
       "partOfSpeech": "n",
       "translation": "язык ассемблера",
       "isPhrase": true
@@ -1744,7 +1744,7 @@
     {
       "id": "u06-004",
       "unit": 6,
-      "term": "Compiler",
+      "term": "compiler",
       "partOfSpeech": "n",
       "translation": "компилятор",
       "isPhrase": false
@@ -1752,7 +1752,7 @@
     {
       "id": "u06-005",
       "unit": 6,
-      "term": "Computer program",
+      "term": "computer program",
       "partOfSpeech": "n",
       "translation": "компьютерная программа",
       "isPhrase": true
@@ -1760,7 +1760,7 @@
     {
       "id": "u06-006",
       "unit": 6,
-      "term": "Conjure up",
+      "term": "conjure up",
       "partOfSpeech": "v",
       "translation": "вызывать в воображении; создавать (идеи или образы)",
       "isPhrase": true
@@ -1768,7 +1768,7 @@
     {
       "id": "u06-007",
       "unit": 6,
-      "term": "Deterministic",
+      "term": "deterministic",
       "partOfSpeech": "adj",
       "translation": "детерминированный",
       "isPhrase": false
@@ -1776,7 +1776,7 @@
     {
       "id": "u06-008",
       "unit": 6,
-      "term": "Eliminate",
+      "term": "eliminate",
       "partOfSpeech": "v",
       "translation": "устранять, исключать",
       "isPhrase": false
@@ -1784,7 +1784,7 @@
     {
       "id": "u06-009",
       "unit": 6,
-      "term": "Embed",
+      "term": "embed",
       "partOfSpeech": "v",
       "translation": "внедрять, встраивать",
       "isPhrase": false
@@ -1792,7 +1792,7 @@
     {
       "id": "u06-010",
       "unit": 6,
-      "term": "Frameworks",
+      "term": "frameworks",
       "partOfSpeech": "n",
       "translation": "фреймворк (основа вашего приложения)",
       "isPhrase": false
@@ -1800,7 +1800,7 @@
     {
       "id": "u06-011",
       "unit": 6,
-      "term": "Fluctuate",
+      "term": "fluctuate",
       "partOfSpeech": "v",
       "translation": "колебаться, изменяться",
       "isPhrase": false
@@ -1808,7 +1808,7 @@
     {
       "id": "u06-012",
       "unit": 6,
-      "term": "Functional paradigm",
+      "term": "functional paradigm",
       "partOfSpeech": "adj",
       "translation": "функциональная парадигма",
       "isPhrase": true
@@ -1816,7 +1816,7 @@
     {
       "id": "u06-013",
       "unit": 6,
-      "term": "High-level language",
+      "term": "high-level language",
       "partOfSpeech": "n",
       "translation": "язык высокого уровня",
       "isPhrase": true
@@ -1824,7 +1824,7 @@
     {
       "id": "u06-014",
       "unit": 6,
-      "term": "Ground breaking",
+      "term": "ground breaking",
       "partOfSpeech": "adj",
       "translation": "новаторский, прорывной (в области технологий или методов)",
       "isPhrase": true
@@ -1832,7 +1832,7 @@
     {
       "id": "u06-015",
       "unit": 6,
-      "term": "Immutability",
+      "term": "immutability",
       "partOfSpeech": "n",
       "translation": "неизменяемость",
       "isPhrase": false
@@ -1840,7 +1840,7 @@
     {
       "id": "u06-016",
       "unit": 6,
-      "term": "Interpreter",
+      "term": "interpreter",
       "partOfSpeech": "n",
       "translation": "интерпретатор",
       "isPhrase": false
@@ -1848,7 +1848,7 @@
     {
       "id": "u06-017",
       "unit": 6,
-      "term": "Machine language",
+      "term": "machine language",
       "partOfSpeech": "n",
       "translation": "машинный язык (двоичный код, непосредственно понятный процессору)",
       "isPhrase": true
@@ -1856,7 +1856,7 @@
     {
       "id": "u06-018",
       "unit": 6,
-      "term": "Legitimate",
+      "term": "legitimate",
       "partOfSpeech": "adj",
       "translation": "допустимый, законный",
       "isPhrase": false
@@ -1864,7 +1864,7 @@
     {
       "id": "u06-019",
       "unit": 6,
-      "term": "Libraries",
+      "term": "libraries",
       "partOfSpeech": "n",
       "translation": "библиотека (заранее определенные функции и классы)",
       "isPhrase": false
@@ -1872,7 +1872,7 @@
     {
       "id": "u06-020",
       "unit": 6,
-      "term": "Loop",
+      "term": "loop",
       "partOfSpeech": "n",
       "translation": "цикл",
       "isPhrase": false
@@ -1880,7 +1880,7 @@
     {
       "id": "u06-021",
       "unit": 6,
-      "term": "Low-level language",
+      "term": "low-level language",
       "partOfSpeech": "n",
       "translation": "язык низкого уровня",
       "isPhrase": true
@@ -1888,7 +1888,7 @@
     {
       "id": "u06-022",
       "unit": 6,
-      "term": "Number-crunching tasks",
+      "term": "number-crunching tasks",
       "partOfSpeech": "adj",
       "translation": "задачи, связанные с интенсивными вычислениями, обработкой чисел",
       "isPhrase": true
@@ -1896,7 +1896,7 @@
     {
       "id": "u06-023",
       "unit": 6,
-      "term": "Object-oriented paradigm",
+      "term": "object-oriented paradigm",
       "partOfSpeech": "adj",
       "translation": "объектно-ориентированный",
       "isPhrase": true
@@ -1904,7 +1904,7 @@
     {
       "id": "u06-024",
       "unit": 6,
-      "term": "Operator",
+      "term": "operator",
       "partOfSpeech": "n",
       "translation": "оператор",
       "isPhrase": false
@@ -1912,7 +1912,7 @@
     {
       "id": "u06-025",
       "unit": 6,
-      "term": "Paradigm",
+      "term": "paradigm",
       "partOfSpeech": "n",
       "translation": "парадигма, модель или подход",
       "isPhrase": false
@@ -1920,7 +1920,7 @@
     {
       "id": "u06-026",
       "unit": 6,
-      "term": "Procedural paradigm",
+      "term": "procedural paradigm",
       "partOfSpeech": "adj",
       "translation": "процедурный",
       "isPhrase": true
@@ -1928,7 +1928,7 @@
     {
       "id": "u06-027",
       "unit": 6,
-      "term": "Syntax",
+      "term": "syntax",
       "partOfSpeech": "n",
       "translation": "синтаксис",
       "isPhrase": false
@@ -1936,7 +1936,7 @@
     {
       "id": "u06-028",
       "unit": 6,
-      "term": "Tedious",
+      "term": "tedious",
       "partOfSpeech": "adj",
       "translation": "утомительный, нудный",
       "isPhrase": false
@@ -1944,7 +1944,7 @@
     {
       "id": "u06-029",
       "unit": 6,
-      "term": "Text editor",
+      "term": "text editor",
       "partOfSpeech": "n",
       "translation": "текстовый редактор",
       "isPhrase": true
@@ -1952,7 +1952,7 @@
     {
       "id": "u06-030",
       "unit": 6,
-      "term": "Variables",
+      "term": "variables",
       "partOfSpeech": "n",
       "translation": "переменные",
       "isPhrase": false
@@ -1960,7 +1960,7 @@
     {
       "id": "u07-001",
       "unit": 7,
-      "term": "Adherence",
+      "term": "adherence",
       "partOfSpeech": "n",
       "translation": "приверженность, верность,соблюдение",
       "isPhrase": false
@@ -1968,7 +1968,7 @@
     {
       "id": "u07-002",
       "unit": 7,
-      "term": "Applet",
+      "term": "applet",
       "partOfSpeech": "n",
       "translation": "прикладная мини-программа",
       "isPhrase": false
@@ -1976,7 +1976,7 @@
     {
       "id": "u07-003",
       "unit": 7,
-      "term": "Application Programming Interface (API)",
+      "term": "application programming interface (API)",
       "partOfSpeech": "n",
       "translation": "программный интерфейс приложения",
       "isPhrase": true
@@ -1984,7 +1984,7 @@
     {
       "id": "u07-004",
       "unit": 7,
-      "term": "Concurrent",
+      "term": "concurrent",
       "partOfSpeech": "adj",
       "translation": "одновременный, параллельный",
       "isPhrase": false
@@ -1992,7 +1992,7 @@
     {
       "id": "u07-005",
       "unit": 7,
-      "term": "Cornerstone",
+      "term": "cornerstone",
       "partOfSpeech": "n",
       "translation": "фундаментальный элемент, основа основ",
       "isPhrase": false
@@ -2000,7 +2000,7 @@
     {
       "id": "u07-006",
       "unit": 7,
-      "term": "Evolving",
+      "term": "evolving",
       "partOfSpeech": "adj",
       "translation": "развивающийся, эволюционирующий",
       "isPhrase": false
@@ -2008,7 +2008,7 @@
     {
       "id": "u07-007",
       "unit": 7,
-      "term": "Fell (through)",
+      "term": "fell (through)",
       "partOfSpeech": "v",
       "translation": "проваливаться; терпеть неудачу",
       "isPhrase": true
@@ -2016,7 +2016,7 @@
     {
       "id": "u07-008",
       "unit": 7,
-      "term": "File extension",
+      "term": "file extension",
       "partOfSpeech": "n",
       "translation": "расширение файла",
       "isPhrase": true
@@ -2024,7 +2024,7 @@
     {
       "id": "u07-009",
       "unit": 7,
-      "term": "Foster",
+      "term": "foster",
       "partOfSpeech": "v",
       "translation": "способствовать",
       "isPhrase": false
@@ -2032,7 +2032,7 @@
     {
       "id": "u07-010",
       "unit": 7,
-      "term": "Information sharing",
+      "term": "information sharing",
       "partOfSpeech": "n",
       "translation": "обмен информацией; информирование",
       "isPhrase": true
@@ -2040,23 +2040,23 @@
     {
       "id": "u07-011",
       "unit": 7,
-      "term": "Java Development Kit (JDK)",
+      "term": "Java development kit (JDK)",
       "partOfSpeech": "n",
-      "translation": "Инструментальный набор JDKнабор для разработки Java-приложений",
+      "translation": "инструментальный набор JDKнабор для разработки Java-приложений",
       "isPhrase": true
     },
     {
       "id": "u07-012",
       "unit": 7,
-      "term": "Java Messaging Service (JMS)",
+      "term": "Java messaging service (JMS)",
       "partOfSpeech": "n",
-      "translation": "Служба сообщений Java, интерфейс JMS",
+      "translation": "служба сообщений Java, интерфейс JMS",
       "isPhrase": true
     },
     {
       "id": "u07-013",
       "unit": 7,
-      "term": "Java Runtime Environment (JRE)",
+      "term": "Java runtime environment (JRE)",
       "partOfSpeech": "n",
       "translation": "исполняющая система Java,",
       "isPhrase": true
@@ -2064,15 +2064,15 @@
     {
       "id": "u07-014",
       "unit": 7,
-      "term": "Java Virtual Machine (JVM)",
+      "term": "Java virtual machine (JVM)",
       "partOfSpeech": "n",
-      "translation": "Виртуальная машина Java (Java Virtual Machine) - это механизм, предоставляющий среду выполнения для управления Java-кодом или приложениями. Виртуальная машина является независимой оболочкой исполнения кода, благодаря которой возможен её запуск на любой ОС, без влияния ОС на выполняемую программу.",
+      "translation": "виртуальная машина Java (Java virtual machine) - это механизм, предоставляющий среду выполнения для управления Java-кодом или приложениями. виртуальная машина является независимой оболочкой исполнения кода, благодаря которой возможен её запуск на любой ОС, без влияния ОС на выполняемую программу.",
       "isPhrase": true
     },
     {
       "id": "u07-015",
       "unit": 7,
-      "term": "Just-in-Time compiler",
+      "term": "just-in-time compiler",
       "partOfSpeech": "n",
       "translation": "динамичный компилятор, JIT-компилятор",
       "isPhrase": true
@@ -2080,7 +2080,7 @@
     {
       "id": "u07-016",
       "unit": 7,
-      "term": "Multithreading",
+      "term": "multithreading",
       "partOfSpeech": "n",
       "translation": "многопотоковость, многопоточность",
       "isPhrase": false
@@ -2088,7 +2088,7 @@
     {
       "id": "u07-017",
       "unit": 7,
-      "term": "Object-oriented",
+      "term": "object-oriented",
       "partOfSpeech": "adj",
       "translation": "объектно-ориентированный, целевой",
       "isPhrase": false
@@ -2096,7 +2096,7 @@
     {
       "id": "u07-018",
       "unit": 7,
-      "term": "Pivotal",
+      "term": "pivotal",
       "partOfSpeech": "adj",
       "translation": "основной, центральный,ключевой",
       "isPhrase": false
@@ -2104,7 +2104,7 @@
     {
       "id": "u07-019",
       "unit": 7,
-      "term": "Remote Method Invocation (RMI)",
+      "term": "remote method invocation (RMI)",
       "partOfSpeech": "n",
       "translation": "программный интерфейс вызова удалённых методов",
       "isPhrase": true
@@ -2112,7 +2112,7 @@
     {
       "id": "u07-020",
       "unit": 7,
-      "term": "Runtime",
+      "term": "runtime",
       "partOfSpeech": "n",
       "translation": "время выполнения",
       "isPhrase": false
@@ -2120,7 +2120,7 @@
     {
       "id": "u07-021",
       "unit": 7,
-      "term": "Set-top box",
+      "term": "set-top box",
       "partOfSpeech": "n",
       "translation": "телевизионная приставка, телевизионный преобразователь",
       "isPhrase": true
@@ -2128,7 +2128,7 @@
     {
       "id": "u07-022",
       "unit": 7,
-      "term": "Source code",
+      "term": "source code",
       "partOfSpeech": "n",
       "translation": "исходный код или текст программы",
       "isPhrase": true
@@ -2136,7 +2136,7 @@
     {
       "id": "u07-023",
       "unit": 7,
-      "term": "Stalwart",
+      "term": "stalwart",
       "partOfSpeech": "n",
       "translation": "оплот",
       "isPhrase": false
@@ -2144,7 +2144,7 @@
     {
       "id": "u07-024",
       "unit": 7,
-      "term": "Stem (from)",
+      "term": "stem (from)",
       "partOfSpeech": "v",
       "translation": "происходить от (чего-л.) ; являться результатом (чего-л.)",
       "isPhrase": true
@@ -2152,7 +2152,7 @@
     {
       "id": "u07-025",
       "unit": 7,
-      "term": "Surge",
+      "term": "surge",
       "partOfSpeech": "n",
       "translation": "всплеск, скачок, резкий подъем",
       "isPhrase": false
@@ -2160,7 +2160,7 @@
     {
       "id": "u07-026",
       "unit": 7,
-      "term": "Switch Case",
+      "term": "switch case",
       "partOfSpeech": "n",
       "translation": "оператор ветвления",
       "isPhrase": true
@@ -2168,7 +2168,7 @@
     {
       "id": "u07-027",
       "unit": 7,
-      "term": "Thread management",
+      "term": "thread management",
       "partOfSpeech": "n",
       "translation": "управление потоками",
       "isPhrase": true
@@ -2176,7 +2176,7 @@
     {
       "id": "u07-028",
       "unit": 7,
-      "term": "Versatility",
+      "term": "versatility",
       "partOfSpeech": "n",
       "translation": "разносторонность,многосторонность, универсальность",
       "isPhrase": false
@@ -2184,7 +2184,7 @@
     {
       "id": "u07-029",
       "unit": 7,
-      "term": "Vibrant",
+      "term": "vibrant",
       "partOfSpeech": "adj",
       "translation": "живой, энергичный, яркий",
       "isPhrase": false
@@ -2192,7 +2192,7 @@
     {
       "id": "u07-030",
       "unit": 7,
-      "term": "Witness",
+      "term": "witness",
       "partOfSpeech": "v",
       "translation": "быть временем совершения, быть местом совершения, видеть",
       "isPhrase": false
@@ -2200,7 +2200,7 @@
     {
       "id": "u08-001",
       "unit": 8,
-      "term": "Accurate",
+      "term": "accurate",
       "partOfSpeech": "adj",
       "translation": "верный, правильный, точный",
       "isPhrase": false
@@ -2208,7 +2208,7 @@
     {
       "id": "u08-002",
       "unit": 8,
-      "term": "Actionable information",
+      "term": "actionable information",
       "partOfSpeech": "n",
       "translation": "полезная информация",
       "isPhrase": true
@@ -2216,7 +2216,7 @@
     {
       "id": "u08-003",
       "unit": 8,
-      "term": "Array",
+      "term": "array",
       "partOfSpeech": "n",
       "translation": "массив, множество",
       "isPhrase": false
@@ -2224,15 +2224,15 @@
     {
       "id": "u08-004",
       "unit": 8,
-      "term": "Artificial General Intelligence (AGI)",
+      "term": "artificial general intelligence (AGI)",
       "partOfSpeech": "n",
-      "translation": "Общий искусственный интеллект, общий ИИ",
+      "translation": "общий искусственный интеллект, общий ИИ",
       "isPhrase": true
     },
     {
       "id": "u08-005",
       "unit": 8,
-      "term": "Bet",
+      "term": "bet",
       "partOfSpeech": "n",
       "translation": "ставка, пари",
       "isPhrase": false
@@ -2240,7 +2240,7 @@
     {
       "id": "u08-006",
       "unit": 8,
-      "term": "Conflate",
+      "term": "conflate",
       "partOfSpeech": "v",
       "translation": "соединять, объединять",
       "isPhrase": false
@@ -2248,7 +2248,7 @@
     {
       "id": "u08-007",
       "unit": 8,
-      "term": "Correlation",
+      "term": "correlation",
       "partOfSpeech": "n",
       "translation": "взаимосвязь, соотношение",
       "isPhrase": false
@@ -2256,7 +2256,7 @@
     {
       "id": "u08-008",
       "unit": 8,
-      "term": "Data set",
+      "term": "data set",
       "partOfSpeech": "n",
       "translation": "набор данных, массив данных",
       "isPhrase": true
@@ -2264,7 +2264,7 @@
     {
       "id": "u08-009",
       "unit": 8,
-      "term": "Detail-oriented",
+      "term": "detail-oriented",
       "partOfSpeech": "adj",
       "translation": "ориентированный на детали, внимательный",
       "isPhrase": false
@@ -2272,7 +2272,7 @@
     {
       "id": "u08-010",
       "unit": 8,
-      "term": "Eponymous",
+      "term": "eponymous",
       "partOfSpeech": "adj",
       "translation": "одноименный, дающий чему-л. свое имя",
       "isPhrase": false
@@ -2280,7 +2280,7 @@
     {
       "id": "u08-011",
       "unit": 8,
-      "term": "Explicit",
+      "term": "explicit",
       "partOfSpeech": "adj",
       "translation": "ясный, явный",
       "isPhrase": false
@@ -2288,7 +2288,7 @@
     {
       "id": "u08-012",
       "unit": 8,
-      "term": "Gain",
+      "term": "gain",
       "partOfSpeech": "v",
       "translation": "получать, приобретать",
       "isPhrase": false
@@ -2296,7 +2296,7 @@
     {
       "id": "u08-013",
       "unit": 8,
-      "term": "Immense",
+      "term": "immense",
       "partOfSpeech": "adj",
       "translation": "огромный, безмерный, необъятный",
       "isPhrase": false
@@ -2304,7 +2304,7 @@
     {
       "id": "u08-014",
       "unit": 8,
-      "term": "Inevitable",
+      "term": "inevitable",
       "partOfSpeech": "adj",
       "translation": "неизбежный, неминуемый",
       "isPhrase": false
@@ -2312,7 +2312,7 @@
     {
       "id": "u08-015",
       "unit": 8,
-      "term": "Infancy",
+      "term": "infancy",
       "partOfSpeech": "n",
       "translation": "раннее детство, младенчество, ранняя стадия",
       "isPhrase": false
@@ -2320,7 +2320,7 @@
     {
       "id": "u08-016",
       "unit": 8,
-      "term": "Ingest",
+      "term": "ingest",
       "partOfSpeech": "v",
       "translation": "глотать, проглатывать",
       "isPhrase": false
@@ -2328,7 +2328,7 @@
     {
       "id": "u08-017",
       "unit": 8,
-      "term": "Large Language Model (LLM)",
+      "term": "large language model (LLM)",
       "partOfSpeech": "n",
       "translation": "большая языковая модель,статистическая языковая модель",
       "isPhrase": true
@@ -2336,7 +2336,7 @@
     {
       "id": "u08-018",
       "unit": 8,
-      "term": "Lead generation",
+      "term": "lead generation",
       "partOfSpeech": "n",
       "translation": "привлечение потенциальных клиентов, лидогенерация",
       "isPhrase": true
@@ -2344,7 +2344,7 @@
     {
       "id": "u08-019",
       "unit": 8,
-      "term": "Machine vision",
+      "term": "machine vision",
       "partOfSpeech": "n",
       "translation": "автоматический анализ видеоинформации, искусственное зрение",
       "isPhrase": true
@@ -2352,7 +2352,7 @@
     {
       "id": "u08-020",
       "unit": 8,
-      "term": "Natural Language Processing (NLP)",
+      "term": "natural language processing (NLP)",
       "partOfSpeech": "n",
       "translation": "автоматическая обработка естественного языка; обработка текстов на естественных языках",
       "isPhrase": true
@@ -2360,7 +2360,7 @@
     {
       "id": "u08-021",
       "unit": 8,
-      "term": "Obstruction",
+      "term": "obstruction",
       "partOfSpeech": "n",
       "translation": "препятствие, помеха",
       "isPhrase": false
@@ -2368,7 +2368,7 @@
     {
       "id": "u08-022",
       "unit": 8,
-      "term": "Outpace",
+      "term": "outpace",
       "partOfSpeech": "v",
       "translation": "опережать, идти быстрее",
       "isPhrase": false
@@ -2376,7 +2376,7 @@
     {
       "id": "u08-023",
       "unit": 8,
-      "term": "Pinnacle",
+      "term": "pinnacle",
       "partOfSpeech": "n",
       "translation": "вершина, пик, апофеоз",
       "isPhrase": false
@@ -2384,7 +2384,7 @@
     {
       "id": "u08-024",
       "unit": 8,
-      "term": "Plague",
+      "term": "plague",
       "partOfSpeech": "v",
       "translation": "досаждать",
       "isPhrase": false
@@ -2392,7 +2392,7 @@
     {
       "id": "u08-025",
       "unit": 8,
-      "term": "Procure",
+      "term": "procure",
       "partOfSpeech": "v",
       "translation": "достигать, добывать",
       "isPhrase": false
@@ -2400,7 +2400,7 @@
     {
       "id": "u08-026",
       "unit": 8,
-      "term": "Prominent",
+      "term": "prominent",
       "partOfSpeech": "adj",
       "translation": "заметный, выступающий, выдающийся",
       "isPhrase": false
@@ -2408,7 +2408,7 @@
     {
       "id": "u08-027",
       "unit": 8,
-      "term": "Query",
+      "term": "query",
       "partOfSpeech": "n",
       "translation": "вопрос, запрос",
       "isPhrase": false
@@ -2416,7 +2416,7 @@
     {
       "id": "u08-028",
       "unit": 8,
-      "term": "Reasoning",
+      "term": "reasoning",
       "partOfSpeech": "n",
       "translation": "рассуждение, умозаключение",
       "isPhrase": false
@@ -2424,7 +2424,7 @@
     {
       "id": "u08-029",
       "unit": 8,
-      "term": "Reinforcement Learning",
+      "term": "reinforcement learning",
       "partOfSpeech": "n",
       "translation": "обучение с подкреплением",
       "isPhrase": true
@@ -2432,7 +2432,7 @@
     {
       "id": "u08-030",
       "unit": 8,
-      "term": "Robotic Process Automation (RPA)",
+      "term": "robotic process automation (RPA)",
       "partOfSpeech": "n",
       "translation": "роботизированная автоматизация процессов",
       "isPhrase": true
@@ -2440,7 +2440,7 @@
     {
       "id": "u08-031",
       "unit": 8,
-      "term": "Rule-based system",
+      "term": "rule-based system",
       "partOfSpeech": "n",
       "translation": "экспертная система, экспертная система на основе продукционных правил",
       "isPhrase": true
@@ -2448,7 +2448,7 @@
     {
       "id": "u08-032",
       "unit": 8,
-      "term": "Self-correction",
+      "term": "self-correction",
       "partOfSpeech": "n",
       "translation": "самоисправление; автоматическое исправление собственных ошибок",
       "isPhrase": false
@@ -2456,7 +2456,7 @@
     {
       "id": "u08-033",
       "unit": 8,
-      "term": "Sentient",
+      "term": "sentient",
       "partOfSpeech": "adj",
       "translation": "разумный",
       "isPhrase": false
@@ -2464,7 +2464,7 @@
     {
       "id": "u08-034",
       "unit": 8,
-      "term": "Society-wide",
+      "term": "society-wide",
       "partOfSpeech": "adj",
       "translation": "в масштабах всего общества",
       "isPhrase": false
@@ -2472,7 +2472,7 @@
     {
       "id": "u08-035",
       "unit": 8,
-      "term": "Subsidiary",
+      "term": "subsidiary",
       "partOfSpeech": "adj",
       "translation": "дочерний, вспомогательный",
       "isPhrase": false
@@ -2480,7 +2480,7 @@
     {
       "id": "u08-036",
       "unit": 8,
-      "term": "Supervised Learning",
+      "term": "supervised learning",
       "partOfSpeech": "n",
       "translation": "контролируемое обучение",
       "isPhrase": true
@@ -2488,7 +2488,7 @@
     {
       "id": "u08-037",
       "unit": 8,
-      "term": "Tedious",
+      "term": "tedious",
       "partOfSpeech": "adj",
       "translation": "нудный, скучный, утомительный",
       "isPhrase": false
@@ -2496,7 +2496,7 @@
     {
       "id": "u08-038",
       "unit": 8,
-      "term": "Umbrella term",
+      "term": "umbrella term",
       "partOfSpeech": "n",
       "translation": "обобщающий термин/понятие",
       "isPhrase": true
@@ -2504,7 +2504,7 @@
     {
       "id": "u08-039",
       "unit": 8,
-      "term": "Underpin",
+      "term": "underpin",
       "partOfSpeech": "v",
       "translation": "поддерживать, подкреплять",
       "isPhrase": false
@@ -2512,7 +2512,7 @@
     {
       "id": "u08-040",
       "unit": 8,
-      "term": "Versatile",
+      "term": "versatile",
       "partOfSpeech": "adj",
       "translation": "разносторонний, универсальный",
       "isPhrase": false
@@ -2520,7 +2520,7 @@
     {
       "id": "u08-041",
       "unit": 8,
-      "term": "Workflow",
+      "term": "workflow",
       "partOfSpeech": "n",
       "translation": "рабочий процесс, последовательность выполняемых действий",
       "isPhrase": false
@@ -2528,7 +2528,7 @@
     {
       "id": "u09-001",
       "unit": 9,
-      "term": "Alleviate",
+      "term": "alleviate",
       "partOfSpeech": "v",
       "translation": "облегчать, смягчать",
       "isPhrase": false
@@ -2536,7 +2536,7 @@
     {
       "id": "u09-002",
       "unit": 9,
-      "term": "Assembly line",
+      "term": "assembly line",
       "partOfSpeech": "n",
       "translation": "сборочная линия (процесс массового производства)",
       "isPhrase": true
@@ -2544,7 +2544,7 @@
     {
       "id": "u09-003",
       "unit": 9,
-      "term": "Dehumanization",
+      "term": "dehumanization",
       "partOfSpeech": "n",
       "translation": "дегуманизация (отделение человека от его человеческих качеств)",
       "isPhrase": false
@@ -2552,7 +2552,7 @@
     {
       "id": "u09-004",
       "unit": 9,
-      "term": "Electromagnetic levitation",
+      "term": "electromagnetic levitation",
       "partOfSpeech": "n",
       "translation": "электромагнитная левитация",
       "isPhrase": true
@@ -2560,7 +2560,7 @@
     {
       "id": "u09-005",
       "unit": 9,
-      "term": "Eradication",
+      "term": "eradication",
       "partOfSpeech": "n",
       "translation": "искоренение смерти (попытки остановить смерть с помощью технологий)",
       "isPhrase": false
@@ -2568,7 +2568,7 @@
     {
       "id": "u09-006",
       "unit": 9,
-      "term": "Extinction",
+      "term": "extinction",
       "partOfSpeech": "n",
       "translation": "вымирание, исчезновение",
       "isPhrase": false
@@ -2576,7 +2576,7 @@
     {
       "id": "u09-007",
       "unit": 9,
-      "term": "Feasible",
+      "term": "feasible",
       "partOfSpeech": "adj",
       "translation": "осуществимый, реальный, возможный для реализации",
       "isPhrase": false
@@ -2584,7 +2584,7 @@
     {
       "id": "u09-008",
       "unit": 9,
-      "term": "Genetic modification",
+      "term": "genetic modification",
       "partOfSpeech": "n",
       "translation": "генетическая модификация (изменение генов)",
       "isPhrase": true
@@ -2592,7 +2592,7 @@
     {
       "id": "u09-009",
       "unit": 9,
-      "term": "Human enhancement",
+      "term": "human enhancement",
       "partOfSpeech": "n",
       "translation": "улучшение возможностей человека",
       "isPhrase": true
@@ -2600,7 +2600,7 @@
     {
       "id": "u09-010",
       "unit": 9,
-      "term": "Humanoid robot",
+      "term": "humanoid robot",
       "partOfSpeech": "n",
       "translation": "человекоподобный робот, робот-гуманоид",
       "isPhrase": true
@@ -2608,7 +2608,7 @@
     {
       "id": "u09-011",
       "unit": 9,
-      "term": "Implications",
+      "term": "implications",
       "partOfSpeech": "n",
       "translation": "последствие, результат",
       "isPhrase": false
@@ -2616,7 +2616,7 @@
     {
       "id": "u09-012",
       "unit": 9,
-      "term": "Keep up with",
+      "term": "keep up with",
       "partOfSpeech": "v",
       "translation": "идти в ногу с; успевать за; быть в курсе",
       "isPhrase": true
@@ -2624,7 +2624,7 @@
     {
       "id": "u09-013",
       "unit": 9,
-      "term": "Life expectancy",
+      "term": "life expectancy",
       "partOfSpeech": "n",
       "translation": "ожидаемая продолжительность жизни",
       "isPhrase": true
@@ -2632,7 +2632,7 @@
     {
       "id": "u09-014",
       "unit": 9,
-      "term": "Mechanization",
+      "term": "mechanization",
       "partOfSpeech": "n",
       "translation": "механизация (замена ручного труда машинами)",
       "isPhrase": false
@@ -2640,7 +2640,7 @@
     {
       "id": "u09-015",
       "unit": 9,
-      "term": "Metaverse",
+      "term": "metaverse",
       "partOfSpeech": "n",
       "translation": "метавселенная",
       "isPhrase": false
@@ -2648,7 +2648,7 @@
     {
       "id": "u09-016",
       "unit": 9,
-      "term": "Nanotechnology",
+      "term": "nanotechnology",
       "partOfSpeech": "n",
       "translation": "нанотехнология",
       "isPhrase": false
@@ -2656,7 +2656,7 @@
     {
       "id": "u09-017",
       "unit": 9,
-      "term": "Neurotechnology",
+      "term": "neurotechnology",
       "partOfSpeech": "n",
       "translation": "нейротехнология",
       "isPhrase": false
@@ -2664,7 +2664,7 @@
     {
       "id": "u09-018",
       "unit": 9,
-      "term": "Precision",
+      "term": "precision",
       "partOfSpeech": "n",
       "translation": "точность",
       "isPhrase": false
@@ -2672,7 +2672,7 @@
     {
       "id": "u09-019",
       "unit": 9,
-      "term": "Prosthesis",
+      "term": "prosthesis",
       "partOfSpeech": "n",
       "translation": "протез",
       "isPhrase": false
@@ -2680,7 +2680,7 @@
     {
       "id": "u09-020",
       "unit": 9,
-      "term": "Radical life extension",
+      "term": "radical life extension",
       "partOfSpeech": "n",
       "translation": "радикальное продление жизни",
       "isPhrase": true
@@ -2688,7 +2688,7 @@
     {
       "id": "u09-021",
       "unit": 9,
-      "term": "Robotic exoskeleton",
+      "term": "robotic exoskeleton",
       "partOfSpeech": "n",
       "translation": "роботизированный экзоскелет",
       "isPhrase": true
@@ -2696,7 +2696,7 @@
     {
       "id": "u09-022",
       "unit": 9,
-      "term": "Robots takeover",
+      "term": "robots takeover",
       "partOfSpeech": "n",
       "translation": "захват роботов, когда роботы управляют или заменяют людей",
       "isPhrase": true
@@ -2704,7 +2704,7 @@
     {
       "id": "u09-023",
       "unit": 9,
-      "term": "Seamless",
+      "term": "seamless",
       "partOfSpeech": "adj",
       "translation": "плавный, непрерывный; бесшовный",
       "isPhrase": false
@@ -2712,7 +2712,7 @@
     {
       "id": "u09-024",
       "unit": 9,
-      "term": "Springboard",
+      "term": "springboard",
       "partOfSpeech": "n",
       "translation": "трамплин, стартовая площадка (метафора для новых идей или технологий)",
       "isPhrase": false
@@ -2720,7 +2720,7 @@
     {
       "id": "u09-025",
       "unit": 9,
-      "term": "Transhumanism",
+      "term": "transhumanism",
       "partOfSpeech": "n",
       "translation": "трансгуманизм; движение за технологическое расширение возможностей человека",
       "isPhrase": false
@@ -2728,7 +2728,7 @@
     {
       "id": "u10-001",
       "unit": 10,
-      "term": "Advent",
+      "term": "advent",
       "partOfSpeech": "n",
       "translation": "наступление (эпохи, события), прибытие, приход",
       "isPhrase": false
@@ -2736,7 +2736,7 @@
     {
       "id": "u10-002",
       "unit": 10,
-      "term": "Agile",
+      "term": "agile",
       "partOfSpeech": "adj",
       "translation": "подвижный, проворный",
       "isPhrase": false
@@ -2746,13 +2746,13 @@
       "unit": 10,
       "term": "AI engineer",
       "partOfSpeech": "n",
-      "translation": "Инженер ИИ",
+      "translation": "инженер ИИ",
       "isPhrase": true
     },
     {
       "id": "u10-004",
       "unit": 10,
-      "term": "Anticipate",
+      "term": "anticipate",
       "partOfSpeech": "v",
       "translation": "ожидать, предвидеть",
       "isPhrase": false
@@ -2760,15 +2760,15 @@
     {
       "id": "u10-005",
       "unit": 10,
-      "term": "Blockchain developer",
+      "term": "blockchain developer",
       "partOfSpeech": "n",
-      "translation": "Блокче́йн-разрабо́тчик",
+      "translation": "блокче́йн-разрабо́тчик",
       "isPhrase": true
     },
     {
       "id": "u10-006",
       "unit": 10,
-      "term": "Career landscape",
+      "term": "career landscape",
       "partOfSpeech": "n",
       "translation": "карьерный ландшафт",
       "isPhrase": true
@@ -2776,7 +2776,7 @@
     {
       "id": "u10-007",
       "unit": 10,
-      "term": "Cater for",
+      "term": "cater for",
       "partOfSpeech": "v",
       "translation": "удовлетворять требования",
       "isPhrase": true
@@ -2784,7 +2784,7 @@
     {
       "id": "u10-008",
       "unit": 10,
-      "term": "Coding skills",
+      "term": "coding skills",
       "partOfSpeech": "n",
       "translation": "навыки программирования",
       "isPhrase": true
@@ -2792,7 +2792,7 @@
     {
       "id": "u10-009",
       "unit": 10,
-      "term": "Communication skills",
+      "term": "communication skills",
       "partOfSpeech": "n",
       "translation": "навыки общения",
       "isPhrase": true
@@ -2800,7 +2800,7 @@
     {
       "id": "u10-010",
       "unit": 10,
-      "term": "Competitive edge",
+      "term": "competitive edge",
       "partOfSpeech": "n",
       "translation": "конкурентное преимущество",
       "isPhrase": true
@@ -2808,7 +2808,7 @@
     {
       "id": "u10-011",
       "unit": 10,
-      "term": "Computer operator",
+      "term": "computer operator",
       "partOfSpeech": "n",
       "translation": "оператор ПК",
       "isPhrase": true
@@ -2816,7 +2816,7 @@
     {
       "id": "u10-012",
       "unit": 10,
-      "term": "Contribute",
+      "term": "contribute",
       "partOfSpeech": "v",
       "translation": "способствовать, вносить вклад",
       "isPhrase": false
@@ -2824,7 +2824,7 @@
     {
       "id": "u10-013",
       "unit": 10,
-      "term": "Critical thinking",
+      "term": "critical thinking",
       "partOfSpeech": "n",
       "translation": "аналитическое (критическое) мышление",
       "isPhrase": true
@@ -2832,7 +2832,7 @@
     {
       "id": "u10-014",
       "unit": 10,
-      "term": "Cybersecurity specialist",
+      "term": "cybersecurity specialist",
       "partOfSpeech": "n",
       "translation": "специалист по кибербезопасности",
       "isPhrase": true
@@ -2840,7 +2840,7 @@
     {
       "id": "u10-015",
       "unit": 10,
-      "term": "Data scientist",
+      "term": "data scientist",
       "partOfSpeech": "n",
       "translation": "специалист по обработке и анализу данных",
       "isPhrase": true
@@ -2848,7 +2848,7 @@
     {
       "id": "u10-016",
       "unit": 10,
-      "term": "Digestible",
+      "term": "digestible",
       "partOfSpeech": "adj",
       "translation": "легко усваиваемый",
       "isPhrase": false
@@ -2856,7 +2856,7 @@
     {
       "id": "u10-017",
       "unit": 10,
-      "term": "Dive into",
+      "term": "dive into",
       "partOfSpeech": "v",
       "translation": "погрузиться в",
       "isPhrase": true
@@ -2864,7 +2864,7 @@
     {
       "id": "u10-018",
       "unit": 10,
-      "term": "E-commerce",
+      "term": "e-commerce",
       "partOfSpeech": "n",
       "translation": "электронная коммерция",
       "isPhrase": false
@@ -2872,7 +2872,7 @@
     {
       "id": "u10-019",
       "unit": 10,
-      "term": "Ever-expanding",
+      "term": "ever-expanding",
       "partOfSpeech": "adj",
       "translation": "постоянно расширяющийся",
       "isPhrase": false
@@ -2880,7 +2880,7 @@
     {
       "id": "u10-020",
       "unit": 10,
-      "term": "Expertise",
+      "term": "expertise",
       "partOfSpeech": "n",
       "translation": "опыт, знания, мастерство",
       "isPhrase": false
@@ -2888,7 +2888,7 @@
     {
       "id": "u10-021",
       "unit": 10,
-      "term": "Exploratory data analysis (EDA)",
+      "term": "exploratory data analysis (EDA)",
       "partOfSpeech": "n",
       "translation": "разведывательный анализ данных (EDA)",
       "isPhrase": true
@@ -2896,7 +2896,7 @@
     {
       "id": "u10-022",
       "unit": 10,
-      "term": "Foster",
+      "term": "foster",
       "partOfSpeech": "v",
       "translation": "способствовать",
       "isPhrase": false
@@ -2904,7 +2904,7 @@
     {
       "id": "u10-023",
       "unit": 10,
-      "term": "Forefront",
+      "term": "forefront",
       "partOfSpeech": "n",
       "translation": "первый план, авангард",
       "isPhrase": false
@@ -2912,7 +2912,7 @@
     {
       "id": "u10-024",
       "unit": 10,
-      "term": "Gather",
+      "term": "gather",
       "partOfSpeech": "v",
       "translation": "собирать (вместе)",
       "isPhrase": false
@@ -2920,7 +2920,7 @@
     {
       "id": "u10-025",
       "unit": 10,
-      "term": "Goal oriented",
+      "term": "goal oriented",
       "partOfSpeech": "adj",
       "translation": "ориентированный на достижение цели",
       "isPhrase": true
@@ -2928,7 +2928,7 @@
     {
       "id": "u10-026",
       "unit": 10,
-      "term": "Hands-on experience",
+      "term": "hands-on experience",
       "partOfSpeech": "n",
       "translation": "опыт практической работы",
       "isPhrase": true
@@ -2936,7 +2936,7 @@
     {
       "id": "u10-027",
       "unit": 10,
-      "term": "Hard skills",
+      "term": "hard skills",
       "partOfSpeech": "n",
       "translation": "профессиональные навыки",
       "isPhrase": true
@@ -2944,7 +2944,7 @@
     {
       "id": "u10-028",
       "unit": 10,
-      "term": "Help desk technician",
+      "term": "help desk technician",
       "partOfSpeech": "n",
       "translation": "специалист службы поддержки",
       "isPhrase": true
@@ -2952,7 +2952,7 @@
     {
       "id": "u10-029",
       "unit": 10,
-      "term": "Information and communication technology (ICT)",
+      "term": "information and communication technology (ICT)",
       "partOfSpeech": "n",
       "translation": "информационно-коммуникационные технологии",
       "isPhrase": true
@@ -2962,7 +2962,7 @@
       "unit": 10,
       "term": "IT career path",
       "partOfSpeech": "n",
-      "translation": "Карьера в сфере ИТ",
+      "translation": "карьера в сфере ИТ",
       "isPhrase": true
     },
     {
@@ -2970,7 +2970,7 @@
       "unit": 10,
       "term": "IT support specialist",
       "partOfSpeech": "n",
-      "translation": "Специалист по ИТ-поддержке",
+      "translation": "специалист по ИТ-поддержке",
       "isPhrase": true
     },
     {
@@ -2984,7 +2984,7 @@
     {
       "id": "u10-033",
       "unit": 10,
-      "term": "Leadership",
+      "term": "leadership",
       "partOfSpeech": "n",
       "translation": "руководство (лидерство)",
       "isPhrase": false
@@ -2992,7 +2992,7 @@
     {
       "id": "u10-034",
       "unit": 10,
-      "term": "Logical thinking",
+      "term": "logical thinking",
       "partOfSpeech": "n",
       "translation": "логическое мышление",
       "isPhrase": true
@@ -3000,15 +3000,15 @@
     {
       "id": "u10-035",
       "unit": 10,
-      "term": "Machine learning engineer",
+      "term": "machine learning engineer",
       "partOfSpeech": "n",
-      "translation": "Инженер по машинному обучению",
+      "translation": "инженер по машинному обучению",
       "isPhrase": true
     },
     {
       "id": "u10-036",
       "unit": 10,
-      "term": "Meet deadlines",
+      "term": "meet deadlines",
       "partOfSpeech": "v",
       "translation": "укладываться в сроки",
       "isPhrase": true
@@ -3016,7 +3016,7 @@
     {
       "id": "u10-037",
       "unit": 10,
-      "term": "Meetup",
+      "term": "meetup",
       "partOfSpeech": "n",
       "translation": "неформальная встреча",
       "isPhrase": false
@@ -3024,7 +3024,7 @@
     {
       "id": "u10-038",
       "unit": 10,
-      "term": "Much-in-demand",
+      "term": "much-in-demand",
       "partOfSpeech": "adj",
       "translation": "очень востребованный",
       "isPhrase": false
@@ -3032,15 +3032,15 @@
     {
       "id": "u10-039",
       "unit": 10,
-      "term": "Network analyst",
+      "term": "network analyst",
       "partOfSpeech": "n",
-      "translation": "Сетевой аналитик",
+      "translation": "сетевой аналитик",
       "isPhrase": true
     },
     {
       "id": "u10-040",
       "unit": 10,
-      "term": "Network architect",
+      "term": "network architect",
       "partOfSpeech": "n",
       "translation": "сетевой архитектор",
       "isPhrase": true
@@ -3048,7 +3048,7 @@
     {
       "id": "u10-041",
       "unit": 10,
-      "term": "Non-tech",
+      "term": "non-tech",
       "partOfSpeech": "adj",
       "translation": "нетехнический",
       "isPhrase": false
@@ -3056,7 +3056,7 @@
     {
       "id": "u10-042",
       "unit": 10,
-      "term": "Oral communication",
+      "term": "oral communication",
       "partOfSpeech": "n",
       "translation": "устное общение",
       "isPhrase": true
@@ -3064,7 +3064,7 @@
     {
       "id": "u10-043",
       "unit": 10,
-      "term": "Penetration test",
+      "term": "penetration test",
       "partOfSpeech": "n",
       "translation": "тест на проникновение с целью проверки системы защиты",
       "isPhrase": true
@@ -3072,7 +3072,7 @@
     {
       "id": "u10-044",
       "unit": 10,
-      "term": "Plop down",
+      "term": "plop down",
       "partOfSpeech": "v",
       "translation": "плюхнуться, шлепнуться",
       "isPhrase": true
@@ -3080,7 +3080,7 @@
     {
       "id": "u10-045",
       "unit": 10,
-      "term": "Problem-solving skills",
+      "term": "problem-solving skills",
       "partOfSpeech": "n",
       "translation": "навыки решения проблем",
       "isPhrase": true
@@ -3088,7 +3088,7 @@
     {
       "id": "u10-046",
       "unit": 10,
-      "term": "Programmer",
+      "term": "programmer",
       "partOfSpeech": "n",
       "translation": "программист",
       "isPhrase": false
@@ -3096,7 +3096,7 @@
     {
       "id": "u10-047",
       "unit": 10,
-      "term": "Project manager",
+      "term": "project manager",
       "partOfSpeech": "n",
       "translation": "руководитель проекта",
       "isPhrase": true
@@ -3104,7 +3104,7 @@
     {
       "id": "u10-048",
       "unit": 10,
-      "term": "Proliferation",
+      "term": "proliferation",
       "partOfSpeech": "n",
       "translation": "распространение, быстрое увеличение",
       "isPhrase": false
@@ -3112,7 +3112,7 @@
     {
       "id": "u10-049",
       "unit": 10,
-      "term": "Pursue",
+      "term": "pursue",
       "partOfSpeech": "v",
       "translation": "преследовать",
       "isPhrase": false
@@ -3120,7 +3120,7 @@
     {
       "id": "u10-050",
       "unit": 10,
-      "term": "Quality assurance (QA)",
+      "term": "quality assurance (QA)",
       "partOfSpeech": "n",
       "translation": "контроль качества",
       "isPhrase": true
@@ -3128,7 +3128,7 @@
     {
       "id": "u10-051",
       "unit": 10,
-      "term": "Remote working team",
+      "term": "remote working team",
       "partOfSpeech": "n",
       "translation": "удаленная рабочая команда",
       "isPhrase": true
@@ -3136,7 +3136,7 @@
     {
       "id": "u10-052",
       "unit": 10,
-      "term": "Resilient",
+      "term": "resilient",
       "partOfSpeech": "adj",
       "translation": "устойчивый, стойкий",
       "isPhrase": false
@@ -3144,7 +3144,7 @@
     {
       "id": "u10-053",
       "unit": 10,
-      "term": "Scheduling",
+      "term": "scheduling",
       "partOfSpeech": "n",
       "translation": "планирование",
       "isPhrase": false
@@ -3152,7 +3152,7 @@
     {
       "id": "u10-054",
       "unit": 10,
-      "term": "Self-directed",
+      "term": "self-directed",
       "partOfSpeech": "adj",
       "translation": "самостоятельный, самоуправляемый",
       "isPhrase": false
@@ -3160,7 +3160,7 @@
     {
       "id": "u10-055",
       "unit": 10,
-      "term": "Self-motivated",
+      "term": "self-motivated",
       "partOfSpeech": "adj",
       "translation": "целеустремленный",
       "isPhrase": false
@@ -3168,7 +3168,7 @@
     {
       "id": "u10-056",
       "unit": 10,
-      "term": "Savvy",
+      "term": "savvy",
       "partOfSpeech": "adj",
       "translation": "смышлёный, толковый, сообразительный",
       "isPhrase": false
@@ -3176,7 +3176,7 @@
     {
       "id": "u10-057",
       "unit": 10,
-      "term": "Shifting",
+      "term": "shifting",
       "partOfSpeech": "adj",
       "translation": "изменение, передвижение",
       "isPhrase": false
@@ -3184,7 +3184,7 @@
     {
       "id": "u10-058",
       "unit": 10,
-      "term": "Soft skills",
+      "term": "soft skills",
       "partOfSpeech": "n",
       "translation": "навыки межличностного общения",
       "isPhrase": true
@@ -3192,7 +3192,7 @@
     {
       "id": "u10-059",
       "unit": 10,
-      "term": "Software developer",
+      "term": "software developer",
       "partOfSpeech": "n",
       "translation": "разработчик программного обеспечения",
       "isPhrase": true
@@ -3200,7 +3200,7 @@
     {
       "id": "u10-060",
       "unit": 10,
-      "term": "Spur",
+      "term": "spur",
       "partOfSpeech": "v",
       "translation": "побуждать",
       "isPhrase": false
@@ -3208,7 +3208,7 @@
     {
       "id": "u10-061",
       "unit": 10,
-      "term": "Stream",
+      "term": "stream",
       "partOfSpeech": "n",
       "translation": "поток",
       "isPhrase": false
@@ -3216,7 +3216,7 @@
     {
       "id": "u10-062",
       "unit": 10,
-      "term": "Swath",
+      "term": "swath",
       "partOfSpeech": "n",
       "translation": "ряд, полоса",
       "isPhrase": false
@@ -3224,7 +3224,7 @@
     {
       "id": "u10-063",
       "unit": 10,
-      "term": "System (network) administrator",
+      "term": "system (network) administrator",
       "partOfSpeech": "n",
       "translation": "системный (сетевой) администратор",
       "isPhrase": true
@@ -3232,7 +3232,7 @@
     {
       "id": "u10-064",
       "unit": 10,
-      "term": "Team building",
+      "term": "team building",
       "partOfSpeech": "n",
       "translation": "командообразование, тимбилдинг",
       "isPhrase": true
@@ -3240,7 +3240,7 @@
     {
       "id": "u10-065",
       "unit": 10,
-      "term": "Teamwork",
+      "term": "teamwork",
       "partOfSpeech": "n",
       "translation": "работа в команде",
       "isPhrase": false
@@ -3248,7 +3248,7 @@
     {
       "id": "u10-066",
       "unit": 10,
-      "term": "Technical writer",
+      "term": "technical writer",
       "partOfSpeech": "n",
       "translation": "редактор технической документации",
       "isPhrase": true
@@ -3256,7 +3256,7 @@
     {
       "id": "u10-067",
       "unit": 10,
-      "term": "Technology know-how",
+      "term": "technology know-how",
       "partOfSpeech": "n",
       "translation": "научно-технические знания",
       "isPhrase": true
@@ -3264,7 +3264,7 @@
     {
       "id": "u10-068",
       "unit": 10,
-      "term": "Time management",
+      "term": "time management",
       "partOfSpeech": "n",
       "translation": "планирование рабочего времени",
       "isPhrase": true
@@ -3280,7 +3280,7 @@
     {
       "id": "u10-070",
       "unit": 10,
-      "term": "Unprecedented",
+      "term": "unprecedented",
       "partOfSpeech": "adj",
       "translation": "беспрецедентный, небывалый",
       "isPhrase": false
@@ -3288,15 +3288,15 @@
     {
       "id": "u10-071",
       "unit": 10,
-      "term": "Web developer",
+      "term": "web developer",
       "partOfSpeech": "n",
-      "translation": "Веб-разработчик",
+      "translation": "веб-разработчик",
       "isPhrase": true
     },
     {
       "id": "u10-072",
       "unit": 10,
-      "term": "Web designer (webmaster)",
+      "term": "web designer (webmaster)",
       "partOfSpeech": "n",
       "translation": "веб-дизайнер (веб-мастер)",
       "isPhrase": true
@@ -3304,7 +3304,7 @@
     {
       "id": "u10-073",
       "unit": 10,
-      "term": "Wireframe",
+      "term": "wireframe",
       "partOfSpeech": "n",
       "translation": "схема макета, его «скелет» без дизайна, нужен для определения расположения всех элементов макета",
       "isPhrase": false
@@ -3312,7 +3312,7 @@
     {
       "id": "u10-074",
       "unit": 10,
-      "term": "Workload",
+      "term": "workload",
       "partOfSpeech": "n",
       "translation": "рабочая нагрузка",
       "isPhrase": false
@@ -3320,7 +3320,7 @@
     {
       "id": "u10-075",
       "unit": 10,
-      "term": "Written communication",
+      "term": "written communication",
       "partOfSpeech": "n",
       "translation": "письменное общение, переписка",
       "isPhrase": true
@@ -3328,7 +3328,7 @@
     {
       "id": "u11-001",
       "unit": 11,
-      "term": "Abstraction",
+      "term": "abstraction",
       "partOfSpeech": "n",
       "translation": "абстракция, обобщение",
       "isPhrase": false
@@ -3336,7 +3336,7 @@
     {
       "id": "u11-002",
       "unit": 11,
-      "term": "Academic papers",
+      "term": "academic papers",
       "partOfSpeech": "n",
       "translation": "научные труды, статьи",
       "isPhrase": true
@@ -3344,7 +3344,7 @@
     {
       "id": "u11-003",
       "unit": 11,
-      "term": "Admire",
+      "term": "admire",
       "partOfSpeech": "v",
       "translation": "любоваться, восхищаться",
       "isPhrase": false
@@ -3352,7 +3352,7 @@
     {
       "id": "u11-004",
       "unit": 11,
-      "term": "Apply",
+      "term": "apply",
       "partOfSpeech": "v",
       "translation": "подать заявление",
       "isPhrase": false
@@ -3360,7 +3360,7 @@
     {
       "id": "u11-005",
       "unit": 11,
-      "term": "Applied computer science",
+      "term": "applied computer science",
       "partOfSpeech": "n",
       "translation": "прикладная информатика",
       "isPhrase": true
@@ -3368,7 +3368,7 @@
     {
       "id": "u11-006",
       "unit": 11,
-      "term": "Applied mathematics",
+      "term": "applied mathematics",
       "partOfSpeech": "n",
       "translation": "прикладная математика",
       "isPhrase": true
@@ -3376,7 +3376,7 @@
     {
       "id": "u11-007",
       "unit": 11,
-      "term": "Applied mathematician",
+      "term": "applied mathematician",
       "partOfSpeech": "n",
       "translation": "прикладной математик",
       "isPhrase": true
@@ -3384,7 +3384,7 @@
     {
       "id": "u11-008",
       "unit": 11,
-      "term": "Balance",
+      "term": "balance",
       "partOfSpeech": "v",
       "translation": "балансировать",
       "isPhrase": false
@@ -3392,7 +3392,7 @@
     {
       "id": "u11-009",
       "unit": 11,
-      "term": "Blend",
+      "term": "blend",
       "partOfSpeech": "v",
       "translation": "смешивать",
       "isPhrase": false
@@ -3400,7 +3400,7 @@
     {
       "id": "u11-010",
       "unit": 11,
-      "term": "Bullet points",
+      "term": "bullet points",
       "partOfSpeech": "n",
       "translation": "пункты списка",
       "isPhrase": true
@@ -3408,7 +3408,7 @@
     {
       "id": "u11-011",
       "unit": 11,
-      "term": "Capability",
+      "term": "capability",
       "partOfSpeech": "n",
       "translation": "способность, умение",
       "isPhrase": false
@@ -3416,7 +3416,7 @@
     {
       "id": "u11-012",
       "unit": 11,
-      "term": "Challenge",
+      "term": "challenge",
       "partOfSpeech": "v",
       "translation": "бросать вызов",
       "isPhrase": false
@@ -3424,7 +3424,7 @@
     {
       "id": "u11-013",
       "unit": 11,
-      "term": "Clarity",
+      "term": "clarity",
       "partOfSpeech": "n",
       "translation": "ясность, четкость",
       "isPhrase": false
@@ -3432,7 +3432,7 @@
     {
       "id": "u11-014",
       "unit": 11,
-      "term": "Committed",
+      "term": "committed",
       "partOfSpeech": "adj",
       "translation": "преданный, приверженный",
       "isPhrase": false
@@ -3440,7 +3440,7 @@
     {
       "id": "u11-015",
       "unit": 11,
-      "term": "Complex issues",
+      "term": "complex issues",
       "partOfSpeech": "n",
       "translation": "сложные вопросы (проблемы)",
       "isPhrase": true
@@ -3448,7 +3448,7 @@
     {
       "id": "u11-016",
       "unit": 11,
-      "term": "Complexity",
+      "term": "complexity",
       "partOfSpeech": "n",
       "translation": "сложность, комплексность, запутанность",
       "isPhrase": false
@@ -3456,7 +3456,7 @@
     {
       "id": "u11-017",
       "unit": 11,
-      "term": "Computer science",
+      "term": "computer science",
       "partOfSpeech": "n",
       "translation": "информатика",
       "isPhrase": true
@@ -3464,7 +3464,7 @@
     {
       "id": "u11-018",
       "unit": 11,
-      "term": "Computer scientist",
+      "term": "computer scientist",
       "partOfSpeech": "n",
       "translation": "компьютерный специалист, информатик, программист",
       "isPhrase": true
@@ -3472,7 +3472,7 @@
     {
       "id": "u11-019",
       "unit": 11,
-      "term": "Concise",
+      "term": "concise",
       "partOfSpeech": "adj",
       "translation": "краткий, лаконичный",
       "isPhrase": false
@@ -3480,7 +3480,7 @@
     {
       "id": "u11-020",
       "unit": 11,
-      "term": "Concurrency",
+      "term": "concurrency",
       "partOfSpeech": "n",
       "translation": "параллельное выполнение нескольких задач; конкурентность",
       "isPhrase": false
@@ -3488,7 +3488,7 @@
     {
       "id": "u11-021",
       "unit": 11,
-      "term": "Consequences",
+      "term": "consequences",
       "partOfSpeech": "n",
       "translation": "следствие, последствие, результат",
       "isPhrase": false
@@ -3496,7 +3496,7 @@
     {
       "id": "u11-022",
       "unit": 11,
-      "term": "Curriculum vitae (CV)",
+      "term": "curriculum vitae (CV)",
       "partOfSpeech": "n",
       "translation": "краткая биография, резюме",
       "isPhrase": true
@@ -3504,7 +3504,7 @@
     {
       "id": "u11-023",
       "unit": 11,
-      "term": "Cybersecurity",
+      "term": "cybersecurity",
       "partOfSpeech": "n",
       "translation": "кибербезопасность",
       "isPhrase": false
@@ -3512,7 +3512,7 @@
     {
       "id": "u11-024",
       "unit": 11,
-      "term": "Development tools",
+      "term": "development tools",
       "partOfSpeech": "n",
       "translation": "средства разработки",
       "isPhrase": true
@@ -3520,7 +3520,7 @@
     {
       "id": "u11-025",
       "unit": 11,
-      "term": "Digital assets",
+      "term": "digital assets",
       "partOfSpeech": "n",
       "translation": "цифровые активы",
       "isPhrase": true
@@ -3528,7 +3528,7 @@
     {
       "id": "u11-026",
       "unit": 11,
-      "term": "Documentation",
+      "term": "documentation",
       "partOfSpeech": "n",
       "translation": "документация",
       "isPhrase": false
@@ -3536,7 +3536,7 @@
     {
       "id": "u11-027",
       "unit": 11,
-      "term": "Drawn",
+      "term": "drawn",
       "partOfSpeech": "adj",
       "translation": "заинтересованный, привлеченный",
       "isPhrase": false
@@ -3544,7 +3544,7 @@
     {
       "id": "u11-028",
       "unit": 11,
-      "term": "Dual-role expert",
+      "term": "dual-role expert",
       "partOfSpeech": "n",
       "translation": "эксперт двойной роли",
       "isPhrase": true
@@ -3552,7 +3552,7 @@
     {
       "id": "u11-029",
       "unit": 11,
-      "term": "Energy-efficient",
+      "term": "energy-efficient",
       "partOfSpeech": "adj",
       "translation": "энергоэффективный",
       "isPhrase": false
@@ -3560,7 +3560,7 @@
     {
       "id": "u11-030",
       "unit": 11,
-      "term": "Enroll",
+      "term": "enroll",
       "partOfSpeech": "v",
       "translation": "записываться",
       "isPhrase": false
@@ -3568,7 +3568,7 @@
     {
       "id": "u11-031",
       "unit": 11,
-      "term": "Evaluate",
+      "term": "evaluate",
       "partOfSpeech": "v",
       "translation": "оценивать, вычислять",
       "isPhrase": false
@@ -3576,7 +3576,7 @@
     {
       "id": "u11-032",
       "unit": 11,
-      "term": "Fascination",
+      "term": "fascination",
       "partOfSpeech": "n",
       "translation": "увлечение",
       "isPhrase": false
@@ -3584,7 +3584,7 @@
     {
       "id": "u11-033",
       "unit": 11,
-      "term": "Field of study",
+      "term": "field of study",
       "partOfSpeech": "n",
       "translation": "область изучения",
       "isPhrase": true
@@ -3592,7 +3592,7 @@
     {
       "id": "u11-034",
       "unit": 11,
-      "term": "Handling",
+      "term": "handling",
       "partOfSpeech": "n",
       "translation": "обработка",
       "isPhrase": false
@@ -3600,7 +3600,7 @@
     {
       "id": "u11-035",
       "unit": 11,
-      "term": "Information (data) security specialist",
+      "term": "information (data) security specialist",
       "partOfSpeech": "n",
       "translation": "специалист по информационной безопасности (безопасности данных)",
       "isPhrase": true
@@ -3608,7 +3608,7 @@
     {
       "id": "u11-036",
       "unit": 11,
-      "term": "Innovator",
+      "term": "innovator",
       "partOfSpeech": "n",
       "translation": "новатор",
       "isPhrase": false
@@ -3616,7 +3616,7 @@
     {
       "id": "u11-037",
       "unit": 11,
-      "term": "Interdisciplinary",
+      "term": "interdisciplinary",
       "partOfSpeech": "adj",
       "translation": "междисциплинарный",
       "isPhrase": false
@@ -3624,7 +3624,7 @@
     {
       "id": "u11-038",
       "unit": 11,
-      "term": "Internals",
+      "term": "internals",
       "partOfSpeech": "n",
       "translation": "внутренности, внутреннее состояние",
       "isPhrase": false
@@ -3632,7 +3632,7 @@
     {
       "id": "u11-039",
       "unit": 11,
-      "term": "Job interview",
+      "term": "job interview",
       "partOfSpeech": "n",
       "translation": "собеседование на работу",
       "isPhrase": true
@@ -3640,7 +3640,7 @@
     {
       "id": "u11-040",
       "unit": 11,
-      "term": "Major",
+      "term": "major",
       "partOfSpeech": "n",
       "translation": "ведущая, профильная дисциплина",
       "isPhrase": false
@@ -3648,7 +3648,7 @@
     {
       "id": "u11-041",
       "unit": 11,
-      "term": "Meaningful",
+      "term": "meaningful",
       "partOfSpeech": "adj",
       "translation": "значимый",
       "isPhrase": false
@@ -3656,7 +3656,7 @@
     {
       "id": "u11-042",
       "unit": 11,
-      "term": "Memory-mapped registers",
+      "term": "memory-mapped registers",
       "partOfSpeech": "n",
       "translation": "регистры, отображенные в памяти",
       "isPhrase": true
@@ -3664,7 +3664,7 @@
     {
       "id": "u11-043",
       "unit": 11,
-      "term": "Methodology",
+      "term": "methodology",
       "partOfSpeech": "n",
       "translation": "методология, методика",
       "isPhrase": false
@@ -3672,7 +3672,7 @@
     {
       "id": "u11-044",
       "unit": 11,
-      "term": "Open-source repositories",
+      "term": "open-source repositories",
       "partOfSpeech": "n",
       "translation": "репозитории с открытым исходным кодом",
       "isPhrase": true
@@ -3680,7 +3680,7 @@
     {
       "id": "u11-045",
       "unit": 11,
-      "term": "Parallelism",
+      "term": "parallelism",
       "partOfSpeech": "n",
       "translation": "параллелизм",
       "isPhrase": false
@@ -3688,7 +3688,7 @@
     {
       "id": "u11-046",
       "unit": 11,
-      "term": "Persistence",
+      "term": "persistence",
       "partOfSpeech": "n",
       "translation": "упорство, настойчивость",
       "isPhrase": false
@@ -3696,7 +3696,7 @@
     {
       "id": "u11-047",
       "unit": 11,
-      "term": "Personal trait",
+      "term": "personal trait",
       "partOfSpeech": "n",
       "translation": "черта личности",
       "isPhrase": true
@@ -3704,7 +3704,7 @@
     {
       "id": "u11-048",
       "unit": 11,
-      "term": "Precision",
+      "term": "precision",
       "partOfSpeech": "n",
       "translation": "точность, аккуратность",
       "isPhrase": false
@@ -3712,7 +3712,7 @@
     {
       "id": "u11-049",
       "unit": 11,
-      "term": "Professional",
+      "term": "professional",
       "partOfSpeech": "n",
       "translation": "профессионал",
       "isPhrase": false
@@ -3720,7 +3720,7 @@
     {
       "id": "u11-050",
       "unit": 11,
-      "term": "Proficiency",
+      "term": "proficiency",
       "partOfSpeech": "n",
       "translation": "опытность, умение, уровень владения",
       "isPhrase": false
@@ -3728,7 +3728,7 @@
     {
       "id": "u11-051",
       "unit": 11,
-      "term": "Push boundaries",
+      "term": "push boundaries",
       "partOfSpeech": "v",
       "translation": "расширять границы",
       "isPhrase": true
@@ -3736,7 +3736,7 @@
     {
       "id": "u11-052",
       "unit": 11,
-      "term": "Qualifications",
+      "term": "qualifications",
       "partOfSpeech": "n",
       "translation": "квалификация, диплом",
       "isPhrase": false
@@ -3744,7 +3744,7 @@
     {
       "id": "u11-053",
       "unit": 11,
-      "term": "Repository",
+      "term": "repository",
       "partOfSpeech": "n",
       "translation": "хранилище",
       "isPhrase": false
@@ -3752,7 +3752,7 @@
     {
       "id": "u11-054",
       "unit": 11,
-      "term": "Résumé",
+      "term": "résumé",
       "partOfSpeech": "n",
       "translation": "резюме",
       "isPhrase": false
@@ -3760,7 +3760,7 @@
     {
       "id": "u11-055",
       "unit": 11,
-      "term": "Roadmap",
+      "term": "roadmap",
       "partOfSpeech": "n",
       "translation": "план действий",
       "isPhrase": false
@@ -3768,7 +3768,7 @@
     {
       "id": "u11-056",
       "unit": 11,
-      "term": "Scope",
+      "term": "scope",
       "partOfSpeech": "n",
       "translation": "рамки, сфера, возможности, масштаб",
       "isPhrase": false
@@ -3776,7 +3776,7 @@
     {
       "id": "u11-057",
       "unit": 11,
-      "term": "Scalable",
+      "term": "scalable",
       "partOfSpeech": "adj",
       "translation": "масштабируемый, расширяемый",
       "isPhrase": false
@@ -3784,7 +3784,7 @@
     {
       "id": "u11-058",
       "unit": 11,
-      "term": "Self-study",
+      "term": "self-study",
       "partOfSpeech": "n",
       "translation": "самообучение",
       "isPhrase": false
@@ -3792,7 +3792,7 @@
     {
       "id": "u11-059",
       "unit": 11,
-      "term": "Showcase",
+      "term": "showcase",
       "partOfSpeech": "v",
       "translation": "демонстрировать",
       "isPhrase": false
@@ -3800,7 +3800,7 @@
     {
       "id": "u11-060",
       "unit": 11,
-      "term": "Show voice",
+      "term": "show voice",
       "partOfSpeech": "v",
       "translation": "показать голос",
       "isPhrase": true
@@ -3808,7 +3808,7 @@
     {
       "id": "u11-061",
       "unit": 11,
-      "term": "Solid",
+      "term": "solid",
       "partOfSpeech": "adj",
       "translation": "твердый, прочный",
       "isPhrase": false
@@ -3816,7 +3816,7 @@
     {
       "id": "u11-062",
       "unit": 11,
-      "term": "Specialist",
+      "term": "specialist",
       "partOfSpeech": "n",
       "translation": "специалист",
       "isPhrase": false
@@ -3824,7 +3824,7 @@
     {
       "id": "u11-063",
       "unit": 11,
-      "term": "Speciality",
+      "term": "speciality",
       "partOfSpeech": "n",
       "translation": "специальность",
       "isPhrase": false
@@ -3832,7 +3832,7 @@
     {
       "id": "u11-064",
       "unit": 11,
-      "term": "Stay current",
+      "term": "stay current",
       "partOfSpeech": "v",
       "translation": "идти в ногу со временем",
       "isPhrase": true
@@ -3840,7 +3840,7 @@
     {
       "id": "u11-065",
       "unit": 11,
-      "term": "Strengthen",
+      "term": "strengthen",
       "partOfSpeech": "v",
       "translation": "усиливать, укреплять",
       "isPhrase": false
@@ -3848,7 +3848,7 @@
     {
       "id": "u11-066",
       "unit": 11,
-      "term": "System analyst-programmer",
+      "term": "system analyst-programmer",
       "partOfSpeech": "n",
       "translation": "системный аналитик-программист",
       "isPhrase": true
@@ -3856,7 +3856,7 @@
     {
       "id": "u11-067",
       "unit": 11,
-      "term": "Tackle",
+      "term": "tackle",
       "partOfSpeech": "v",
       "translation": "схватить, взяться",
       "isPhrase": false
@@ -3864,7 +3864,7 @@
     {
       "id": "u11-068",
       "unit": 11,
-      "term": "Targeted",
+      "term": "targeted",
       "partOfSpeech": "adj",
       "translation": "нацеленный, целевой",
       "isPhrase": false
@@ -3872,7 +3872,7 @@
     {
       "id": "u11-069",
       "unit": 11,
-      "term": "Time-consuming",
+      "term": "time-consuming",
       "partOfSpeech": "adj",
       "translation": "отнимающий много времени",
       "isPhrase": false
@@ -3880,7 +3880,7 @@
     {
       "id": "u11-070",
       "unit": 11,
-      "term": "Underpinning",
+      "term": "underpinning",
       "partOfSpeech": "n",
       "translation": "основа; поддерживающая структура",
       "isPhrase": false
@@ -3888,7 +3888,7 @@
     {
       "id": "u11-071",
       "unit": 11,
-      "term": "Under pressure",
+      "term": "under pressure",
       "partOfSpeech": "adv",
       "translation": "в стрессовой ситуации",
       "isPhrase": true
@@ -3896,7 +3896,7 @@
     {
       "id": "u11-072",
       "unit": 11,
-      "term": "Work experience",
+      "term": "work experience",
       "partOfSpeech": "n",
       "translation": "опыт работы",
       "isPhrase": true
@@ -3920,7 +3920,7 @@
     {
       "id": "u02-extra-001",
       "unit": 2,
-      "term": "Client-Server",
+      "term": "client-server",
       "partOfSpeech": "adj",
       "translation": "клиент-серверный",
       "isPhrase": false
@@ -3976,7 +3976,7 @@
     {
       "id": "u03-extra-001",
       "unit": 3,
-      "term": "Uniform Resource Locator (URL)",
+      "term": "uniform resource locator (URL)",
       "partOfSpeech": "n",
       "translation": "унифицированный указатель информационного ресурса (адрес сайта в интернете)",
       "isPhrase": true
@@ -4040,7 +4040,7 @@
     {
       "id": "u04-extra-001",
       "unit": 4,
-      "term": "Firewall",
+      "term": "firewall",
       "partOfSpeech": "n",
       "translation": "брандмауэр, межсетевой экран",
       "isPhrase": false
@@ -4058,7 +4058,7 @@
       "unit": 4,
       "term": "bundled with",
       "partOfSpeech": "adj",
-      "translation": "В комплекте с",
+      "translation": "в комплекте с",
       "isPhrase": true
     },
     {
@@ -4080,7 +4080,7 @@
     {
       "id": "u04-extra-006",
       "unit": 4,
-      "term": "Mitigation",
+      "term": "mitigation",
       "partOfSpeech": "n",
       "translation": "зд. решение",
       "isPhrase": false
@@ -4096,7 +4096,7 @@
     {
       "id": "u04-extra-008",
       "unit": 4,
-      "term": "Arbitrary Code",
+      "term": "arbitrary code",
       "partOfSpeech": "n",
       "translation": "произвольный код",
       "isPhrase": true
@@ -4104,7 +4104,7 @@
     {
       "id": "u04-extra-009",
       "unit": 4,
-      "term": "Evasion Techniques",
+      "term": "evasion techniques",
       "partOfSpeech": "n",
       "translation": "методы уклонения",
       "isPhrase": true
@@ -4128,7 +4128,7 @@
     {
       "id": "u04-extra-012",
       "unit": 4,
-      "term": "Inoculation",
+      "term": "inoculation",
       "partOfSpeech": "n",
       "translation": "прививка, вакцинация",
       "isPhrase": false
@@ -4152,7 +4152,7 @@
     {
       "id": "u04-extra-015",
       "unit": 4,
-      "term": "Invasive",
+      "term": "invasive",
       "partOfSpeech": "adj",
       "translation": "назойливый,",
       "isPhrase": false
@@ -4178,7 +4178,7 @@
       "unit": 4,
       "term": "program routine",
       "partOfSpeech": "n",
-      "translation": "Подпрограмма",
+      "translation": "подпрограмма",
       "isPhrase": true
     },
     {
@@ -4242,7 +4242,7 @@
       "unit": 5,
       "term": "deploy patches",
       "partOfSpeech": "v",
-      "translation": "развертывать исправления (Patch deployment ensures that the fixes are installed on every system that uses the software in question).",
+      "translation": "развертывать исправления (patch deployment ensures that the fixes are installed on every system that uses the software in question).",
       "isPhrase": true
     },
     {
