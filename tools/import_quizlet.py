@@ -11,6 +11,51 @@ import unicodedata
 from pathlib import Path
 
 
+CANONICAL_CASE = {
+    "url": "URL", "uri": "URI", "http": "HTTP", "https": "HTTPS", "html": "HTML",
+    "api": "API", "dns": "DNS", "smtp": "SMTP", "imap": "IMAP",
+    "www": "WWW", "w3c": "W3C", "saas": "SaaS", "paas": "PaaS", "iaas": "IaaS",
+    "css": "CSS", "lan": "LAN", "wan": "WAN", "man": "MAN", "pan": "PAN",
+    "wlan": "WLAN", "wi-fi": "Wi-Fi", "ip": "IP", "jvm": "JVM", "jre": "JRE",
+    "jit": "JIT", "jdk": "JDK", "rmi": "RMI", "jms": "JMS", "ai": "AI",
+    "agi": "AGI", "nlp": "NLP", "llm": "LLM", "rpa": "RPA", "eda": "EDA",
+    "ict": "ICT", "qa": "QA", "ux/ui": "UX/UI", "cv": "CV",
+    "dos": "DoS", "ddos": "DDoS", "pup": "PUP", "vpn": "VPN", "java": "Java",
+    "ии": "ИИ", "впн": "ВПН", "пк": "ПК", "ос": "ОС",
+}
+TOKEN_RE = re.compile(r"[\w]+(?:[-/][\w]+)*", re.UNICODE)
+TOKEN_PART_RE = re.compile(r"[\w]+|[-/]", re.UNICODE)
+
+
+def lowercase_glossary_text(value: str) -> str:
+    """Lowercase ordinary glossary words while retaining acronyms and names."""
+    def normalize_token(match: re.Match[str]) -> str:
+        token = match.group(0)
+        canonical = CANONICAL_CASE.get(token.casefold())
+        if canonical:
+            return canonical
+
+        def normalize_part(part_match: re.Match[str]) -> str:
+            part = part_match.group(0)
+            if part in {"-", "/"}:
+                return part
+            canonical_part = CANONICAL_CASE.get(part.casefold())
+            if canonical_part:
+                return canonical_part
+            if sum(char.isalpha() for char in part) > 1 and not any(char.islower() for char in part):
+                return part
+            # Some exports accidentally join an acronym and a Russian word (e.g. JDKнабор).
+            prefix = re.match(r"^([A-Z][A-Z0-9]{1,})([А-ЯЁа-яё].*)$", part)
+            if prefix and prefix.group(1).casefold() in CANONICAL_CASE:
+                return CANONICAL_CASE[prefix.group(1).casefold()] + prefix.group(2).lower()
+            return part.lower()
+
+        return TOKEN_PART_RE.sub(normalize_part, token)
+
+    value = TOKEN_RE.sub(normalize_token, value)
+    return re.sub(r"\bworld\s+wide\s+web\b", "World Wide Web", value, flags=re.I)
+
+
 def normalize(value: str) -> str:
     value = unicodedata.normalize("NFKC", value).casefold().strip()
     value = re.sub(r"\s*\((?:n|v|adj|adv)\)\s*$", "", value)
@@ -190,6 +235,10 @@ def main() -> int:
             if word is None:
                 raise SystemExit(f"Override does not match a glossary term: Unit {key[0]} {override['term']}")
             word["translation"] = override["translation"]
+
+    for word in payload["words"]:
+        word["term"] = lowercase_glossary_text(word["term"])
+        word["translation"] = lowercase_glossary_text(word["translation"])
 
     args.json.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     if args.csv.exists():
