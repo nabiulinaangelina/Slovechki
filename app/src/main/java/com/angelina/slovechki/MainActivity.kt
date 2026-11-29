@@ -35,6 +35,8 @@ import androidx.compose.material3.Checkbox
 import androidx.compose.material3.FilterChip
 import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedButton
+import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.lightColorScheme
@@ -56,7 +58,9 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import kotlinx.coroutines.delay
+import org.json.JSONArray
 import org.json.JSONObject
+import java.util.UUID
 
 private val Pine = Color(0xFF1E493C)
 private val PineSoft = Color(0xFFE7EEE9)
@@ -81,6 +85,7 @@ private enum class WordFilter(val label: String) {
     NOUN("Существительные"),
     VERB("Глаголы"),
     ADJECTIVE("Прилагательные"),
+    OTHER("Другое"),
     PHRASE("Фразы");
 
     fun includes(word: VocabWord): Boolean = when (this) {
@@ -88,8 +93,62 @@ private enum class WordFilter(val label: String) {
         NOUN -> word.partOfSpeech == "n"
         VERB -> word.partOfSpeech == "v"
         ADJECTIVE -> word.partOfSpeech == "adj"
+        OTHER -> word.partOfSpeech != "n" && word.partOfSpeech != "v" && word.partOfSpeech != "adj"
         PHRASE -> word.isPhrase
     }
+}
+
+private enum class CustomWordType(val code: String, val label: String) {
+    NOUN("n", "Существительное"),
+    VERB("v", "Глагол"),
+    ADJECTIVE("adj", "Прилагательное"),
+    OTHER("other", "Другое");
+}
+
+private const val CUSTOM_UNIT_ID = 0
+
+private val canonicalTokenCase = mapOf(
+    "url" to "URL", "uri" to "URI", "http" to "HTTP", "https" to "HTTPS", "html" to "HTML",
+    "api" to "API", "dns" to "DNS", "smtp" to "SMTP", "imap" to "IMAP",
+    "www" to "WWW", "w3c" to "W3C", "saas" to "SaaS", "paas" to "PaaS", "iaas" to "IaaS",
+    "css" to "CSS", "lan" to "LAN", "wan" to "WAN", "man" to "MAN", "pan" to "PAN",
+    "wlan" to "WLAN", "wi-fi" to "Wi-Fi", "ip" to "IP", "jvm" to "JVM", "jre" to "JRE",
+    "jit" to "JIT", "jdk" to "JDK", "rmi" to "RMI", "jms" to "JMS", "ai" to "AI",
+    "agi" to "AGI", "nlp" to "NLP", "llm" to "LLM", "rpa" to "RPA", "eda" to "EDA",
+    "ict" to "ICT", "qa" to "QA", "ux/ui" to "UX/UI", "cv" to "CV",
+    "dos" to "DoS", "ddos" to "DDoS", "pup" to "PUP", "vpn" to "VPN", "java" to "Java",
+    "ии" to "ИИ", "впн" to "ВПН", "пк" to "ПК", "ос" to "ОС",
+)
+
+private val displayTokenRegex = Regex("""[\p{L}\p{N}]+(?:[-/][\p{L}\p{N}]+)*""")
+private val displayTokenPartRegex = Regex("""[\p{L}\p{N}]+|[-/]""")
+
+private fun normalizeDisplayText(value: String): String {
+    val normalized = displayTokenRegex.replace(value) { match ->
+        val token = match.value
+        canonicalTokenCase[token.lowercase()] ?: displayTokenPartRegex.replace(token) { partMatch ->
+            val part = partMatch.value
+            if (part == "-" || part == "/") {
+                part
+            } else {
+                canonicalTokenCase[part.lowercase()] ?: when {
+                    part.count { it.isLetter() } > 1 && part.none { it.isLowerCase() } -> part
+                    else -> {
+                        val acronymPrefix = Regex("^([A-Z][A-Z0-9]{1,})([А-ЯЁа-яё].*)$").matchEntire(part)
+                        if (acronymPrefix == null) {
+                            part.lowercase()
+                        } else {
+                            val prefix = acronymPrefix.groupValues[1].lowercase()
+                            canonicalTokenCase[prefix]?.let { canonical ->
+                                canonical + acronymPrefix.groupValues[2].lowercase()
+                            } ?: part.lowercase()
+                        }
+                    }
+                }
+            }
+        }
+    }
+    return Regex("(?i)\\bworld\\s+wide\\s+web\\b").replace(normalized, "World Wide Web")
 }
 
 private data class UnitInfo(val id: Int, val title: String, val count: Int)
@@ -148,30 +207,95 @@ private fun readVocabulary(context: Context): Vocabulary {
     return Vocabulary(units, words)
 }
 
+private fun readCustomWords(preferences: android.content.SharedPreferences): List<VocabWord> = runCatching {
+    val saved = JSONArray(preferences.getString("custom_words", "[]"))
+    (0 until saved.length()).mapNotNull { index ->
+        val item = saved.optJSONObject(index) ?: return@mapNotNull null
+        val term = item.optString("term").trim()
+        val translation = item.optString("translation").trim()
+        if (term.isBlank() || translation.isBlank()) return@mapNotNull null
+        VocabWord(
+            id = item.optString("id").ifBlank { UUID.randomUUID().toString() },
+            unit = CUSTOM_UNIT_ID,
+            term = term,
+            partOfSpeech = item.optString("partOfSpeech", "other"),
+            translation = translation,
+            isPhrase = term.split(Regex("\\s+")).size > 1,
+        )
+    }
+}.getOrDefault(emptyList())
+
+private fun writeCustomWords(words: List<VocabWord>): String = JSONArray().apply {
+    words.forEach { word ->
+        put(
+            JSONObject()
+                .put("id", word.id)
+                .put("term", word.term)
+                .put("partOfSpeech", word.partOfSpeech)
+                .put("translation", word.translation),
+        )
+    }
+}.toString()
+
 @Composable
 private fun SlovechkiApp(vocabulary: Vocabulary, preferences: android.content.SharedPreferences) {
+    var customWords by remember { mutableStateOf(readCustomWords(preferences)) }
+    val fullVocabulary = remember(vocabulary, customWords) {
+        Vocabulary(
+            units = vocabulary.units + if (customWords.isNotEmpty()) {
+                listOf(UnitInfo(CUSTOM_UNIT_ID, "Мои карточки", customWords.size))
+            } else {
+                emptyList()
+            },
+            words = vocabulary.words + customWords,
+        )
+    }
     var selectedUnits by remember {
         val saved = preferences.getStringSet("selected_units", null)
-        val initial = saved?.mapNotNull { it.toIntOrNull() }?.toSet() ?: vocabulary.units.map { it.id }.toSet()
+        val initial = saved?.mapNotNull { it.toIntOrNull() }?.toSet() ?: fullVocabulary.units.map { it.id }.toSet()
         mutableStateOf(initial)
     }
     var answered by remember { mutableIntStateOf(preferences.getInt("answered", 0)) }
     var correct by remember { mutableIntStateOf(preferences.getInt("correct", 0)) }
     var studying by remember { mutableStateOf(false) }
     var matching by remember { mutableStateOf(false) }
+    var addingCard by remember { mutableStateOf(false) }
     var wordFilter by remember {
         val saved = preferences.getString("word_filter", WordFilter.ALL.name)
         mutableStateOf(WordFilter.values().firstOrNull { it.name == saved } ?: WordFilter.ALL)
     }
 
-    val unitWords = remember(vocabulary.words, selectedUnits) {
-        vocabulary.words.filter { it.unit in selectedUnits && it.translation.isNotBlank() }
+    val unitWords = remember(fullVocabulary.words, selectedUnits) {
+        fullVocabulary.words.filter { it.unit in selectedUnits && it.translation.isNotBlank() }
     }
     val selectedWords = remember(unitWords, wordFilter) {
         unitWords.filter(wordFilter::includes)
     }
 
-    if (matching && selectedWords.size >= 5) {
+    if (addingCard) {
+        AddCardScreen(
+            onBack = { addingCard = false },
+            onSave = { term, translation, type ->
+                val normalizedTerm = normalizeDisplayText(term.trim())
+                val normalizedTranslation = normalizeDisplayText(translation.trim())
+                val updatedWords = customWords + VocabWord(
+                    id = "custom-${UUID.randomUUID()}",
+                    unit = CUSTOM_UNIT_ID,
+                    term = normalizedTerm,
+                    partOfSpeech = type.code,
+                    translation = normalizedTranslation,
+                    isPhrase = normalizedTerm.split(Regex("\\s+")).size > 1,
+                )
+                customWords = updatedWords
+                preferences.edit().putString("custom_words", writeCustomWords(updatedWords)).apply()
+
+                val updatedUnits = selectedUnits + CUSTOM_UNIT_ID
+                selectedUnits = updatedUnits
+                preferences.edit().putStringSet("selected_units", updatedUnits.map { it.toString() }.toMutableSet()).apply()
+                addingCard = false
+            },
+        )
+    } else if (matching && selectedWords.size >= 5) {
         MatchPairsScreen(
             words = selectedWords,
             onBack = { matching = false },
@@ -193,7 +317,7 @@ private fun SlovechkiApp(vocabulary: Vocabulary, preferences: android.content.Sh
         )
     } else {
         HomeScreen(
-            vocabulary = vocabulary,
+            vocabulary = fullVocabulary,
             selectedUnits = selectedUnits,
             wordFilter = wordFilter,
             answered = answered,
@@ -203,7 +327,7 @@ private fun SlovechkiApp(vocabulary: Vocabulary, preferences: android.content.Sh
                 preferences.edit().putStringSet("selected_units", selectedUnits.map { it.toString() }.toMutableSet()).apply()
             },
             onSelectAll = {
-                selectedUnits = vocabulary.units.map { it.id }.toSet()
+                selectedUnits = fullVocabulary.units.map { it.id }.toSet()
                 preferences.edit().putStringSet("selected_units", selectedUnits.map { it.toString() }.toMutableSet()).apply()
             },
             onClear = {
@@ -216,6 +340,7 @@ private fun SlovechkiApp(vocabulary: Vocabulary, preferences: android.content.Sh
             },
             onStart = { if (selectedWords.isNotEmpty()) studying = true },
             onStartMatching = { if (selectedWords.size >= 5) matching = true },
+            onAddCard = { addingCard = true },
         )
     }
 }
@@ -233,6 +358,7 @@ private fun HomeScreen(
     onWordFilterChange: (WordFilter) -> Unit,
     onStart: () -> Unit,
     onStartMatching: () -> Unit,
+    onAddCard: () -> Unit,
 ) {
     val translatedTotal = vocabulary.words.count { it.translation.isNotBlank() }
     val available = vocabulary.words.count { it.unit in selectedUnits && it.translation.isNotBlank() && wordFilter.includes(it) }
@@ -316,14 +442,19 @@ private fun HomeScreen(
                 ) {
                     Checkbox(checked = selected, onCheckedChange = null)
                     Column(modifier = Modifier.weight(1f).padding(start = 8.dp), verticalArrangement = Arrangement.spacedBy(2.dp)) {
-                        Text("Unit ${unit.id}: ${unit.title.lowercase().replaceFirstChar { it.uppercase() }}", color = Ink, fontSize = 15.sp, fontWeight = FontWeight.SemiBold)
+                        Text(
+                            if (unit.id == CUSTOM_UNIT_ID) unit.title else "Unit ${unit.id}: ${unit.title.lowercase().replaceFirstChar { it.uppercase() }}",
+                            color = Ink,
+                            fontSize = 15.sp,
+                            fontWeight = FontWeight.SemiBold,
+                        )
                         Text(
                             if (wordFilter == WordFilter.ALL) "$translated из ${unit.count} с переводом" else "$translated карточек этого типа",
                             color = Muted,
                             fontSize = 12.sp,
                         )
                     }
-                    if (selected) {
+                    if (selected && unit.id != CUSTOM_UNIT_ID) {
                         Surface(color = PineSoft, shape = RoundedCornerShape(50)) {
                             Text("${unit.id.toString().padStart(2, '0')}", color = Pine, fontSize = 11.sp, fontWeight = FontWeight.Bold, modifier = Modifier.padding(horizontal = 9.dp, vertical = 5.dp))
                         }
@@ -364,7 +495,99 @@ private fun HomeScreen(
         ) {
             Text("Сопоставить 5 пар", fontSize = 16.sp, fontWeight = FontWeight.Bold)
         }
+        OutlinedButton(
+            onClick = onAddCard,
+            modifier = Modifier.fillMaxWidth().height(56.dp),
+            shape = RoundedCornerShape(18.dp),
+            border = BorderStroke(1.5.dp, Pine),
+        ) {
+            Text("Добавить карточку", color = Pine, fontSize = 16.sp, fontWeight = FontWeight.Bold)
+        }
         Text("В режиме пар найди пять совпадений, затем нажми «Дальше» для следующей пятёрки.", color = Muted, fontSize = 12.sp, lineHeight = 18.sp, textAlign = TextAlign.Center, modifier = Modifier.fillMaxWidth())
+    }
+}
+
+@Composable
+private fun AddCardScreen(
+    onBack: () -> Unit,
+    onSave: (term: String, translation: String, type: CustomWordType) -> Unit,
+) {
+    var term by remember { mutableStateOf("") }
+    var translation by remember { mutableStateOf("") }
+    var selectedType by remember { mutableStateOf(CustomWordType.OTHER) }
+    val canSave = term.isNotBlank() && translation.isNotBlank()
+
+    Column(
+        modifier = Modifier
+            .fillMaxSize()
+            .windowInsetsPadding(WindowInsets.safeDrawing)
+            .verticalScroll(rememberScrollState())
+            .padding(horizontal = 20.dp, vertical = 18.dp),
+        verticalArrangement = Arrangement.spacedBy(16.dp),
+    ) {
+        Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+            Surface(
+                modifier = Modifier.size(44.dp).clickable(onClick = onBack),
+                color = Color.White,
+                shape = RoundedCornerShape(14.dp),
+            ) {
+                Box(contentAlignment = Alignment.Center) {
+                    androidx.compose.material3.Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = "Назад", tint = Pine)
+                }
+            }
+            Column {
+                Text("НОВАЯ КАРТОЧКА", color = Pine, fontSize = 11.sp, fontWeight = FontWeight.Bold, letterSpacing = 1.5.sp)
+                Text("Добавь слово и перевод", color = Ink, fontSize = 20.sp, fontWeight = FontWeight.Bold)
+            }
+        }
+
+        OutlinedTextField(
+            value = term,
+            onValueChange = { term = it },
+            modifier = Modifier.fillMaxWidth(),
+            label = { Text("Слово или фраза на английском") },
+            singleLine = true,
+            shape = RoundedCornerShape(16.dp),
+        )
+        OutlinedTextField(
+            value = translation,
+            onValueChange = { translation = it },
+            modifier = Modifier.fillMaxWidth(),
+            label = { Text("Перевод на русском") },
+            minLines = 2,
+            maxLines = 5,
+            shape = RoundedCornerShape(16.dp),
+        )
+
+        Text("ЧАСТЬ РЕЧИ", color = Ink, fontSize = 13.sp, fontWeight = FontWeight.Bold, letterSpacing = 1.sp)
+        Row(
+            modifier = Modifier.fillMaxWidth().horizontalScroll(rememberScrollState()),
+            horizontalArrangement = Arrangement.spacedBy(8.dp),
+        ) {
+            CustomWordType.values().forEach { type ->
+                FilterChip(
+                    selected = selectedType == type,
+                    onClick = { selectedType = type },
+                    label = { Text(type.label, fontSize = 12.sp) },
+                )
+            }
+        }
+        Text(
+            "Карточка появится в разделе «Мои карточки». Фразы из нескольких слов также попадут в фильтр «Фразы».",
+            color = Muted,
+            fontSize = 13.sp,
+            lineHeight = 19.sp,
+        )
+
+        Button(
+            onClick = { if (canSave) onSave(term.trim(), translation.trim(), selectedType) },
+            enabled = canSave,
+            modifier = Modifier.fillMaxWidth().height(56.dp),
+            shape = RoundedCornerShape(18.dp),
+            colors = ButtonDefaults.buttonColors(containerColor = Pine, disabledContainerColor = Color(0xFFB8C3BC)),
+        ) {
+            Text("Сохранить карточку", fontSize = 16.sp, fontWeight = FontWeight.Bold)
+        }
     }
 }
 
